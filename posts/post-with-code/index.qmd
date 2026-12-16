@@ -1,9 +1,3 @@
 ---
-title: "Post With Code"
-author: "Harlow Malloc"
-date: "2026-11-30"
-categories: [news, code, analysis]
-image: "image.jpg"
+title: "TBD"
 ---
-
-This is a post with executable code.

@@ -1,19 +1,14 @@
 ---
-title: "About"
+title: "Heemang Park"
 image: profile.jpg
 about:
   template: jolla
   links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com
+      href: https://linkedin.com/in/heemang
     - icon: github
       text: Github
-      href: https://github.com
-
+      href: https://github.com/heemangpark
 ---
-
-About this blog
+Aim higher, Dive deeper.

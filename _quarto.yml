@@ -2,12 +2,10 @@ project:
   type: website
 
 website:
-  title: "희망 | Research & Notes"
+  title: "Research & Notes"
   navbar:
     right:
       - about.qmd
-      - icon: github
-        href: https://github.com/heemangpark
 
 format:
   html:
