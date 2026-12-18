@@ -1,0 +1,20 @@
+---
+title: "Paper Notes"
+description: "논문 독해 기록 — 문제 설정, 연구자의 사고방식, 주장과 근거, 남은 의문"
+page-layout: full
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, subtitle, categories]
+  field-display-names:
+    date: "읽은 날"
+    subtitle: "논문"
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  feed: true
+---
+
+새 노트: `scripts/new.sh note <slug>` (템플릿: `_templates/paper-note.qmd`)

@@ -1,0 +1,7 @@
+# experiments/ 아래 모든 문서에 적용되는 기본값
+toc: true
+code-fold: true
+code-tools: true
+execute:
+  freeze: auto
+  echo: true

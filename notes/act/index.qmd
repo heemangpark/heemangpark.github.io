@@ -1,0 +1,59 @@
+---
+title: "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware"
+subtitle: "Zhao et al. · RSS 2023"
+date: 2026-11-01            # TODO: 실제 날짜
+date-modified: last-modified
+categories: [action-chunking, imitation-learning]
+description: "샘플 노트 — 템플릿 구조 확인용. 내용을 채운 뒤 사용"
+---
+
+::: {.callout-note appearance="simple"}
+## 메타
+- **논문**: [arXiv](https://arxiv.org/abs/2304.13705) · [@zhao2023act]
+- **읽은 범위**: 전체
+- **상태**: [done]{.badge .done}
+:::
+
+## TL;DR
+
+<!-- TODO -->
+
+## 문제 설정
+
+- **풀려는 문제**:
+- **기존 방법의 한계 (저자 주장)**:
+- **가정·범위**:
+
+## 핵심 아이디어와 방법
+
+<!-- TODO: action chunking, temporal ensembling, CVAE -->
+
+## 주장과 근거
+
+| 주장 | 근거 (§ / Fig / Tab) | 내 평가 |
+|---|---|---|
+| Chunking이 compounding error를 줄인다 | <!-- § --> | <!-- TE 하에서도 성립하는가? --> |
+| Temporal ensembling이 jerky motion을 줄인다 | <!-- § --> | <!-- jerk 정량화 여부 --> |
+
+## 연구자의 사고방식
+
+<!-- TODO -->
+
+## 의문점 · 한계
+
+1. 매 스텝 예측 + temporal ensembling 하에서도 compounding error 감소를 주장할 수 있는가
+2. 고정된 chunk 길이와 ensembling 가중치가 길이·난이도가 다른 태스크에서도 유효한가
+3. 평균화가 multimodal action에서 mode averaging을 일으키지 않는가 → [Open Questions](../../questions.qmd)
+
+## 파생 아이디어
+
+- <!-- TODO -->
+
+## 관련 논문
+
+- Diffusion Policy [@chi2023diffusion] — 같은 청크 예측, 다른 실행 방식(부분 실행 후 재계획)
+
+## References
+
+::: {#refs}
+:::

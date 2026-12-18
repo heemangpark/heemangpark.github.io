@@ -2,9 +2,33 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/post-with-code/index.html",
-      "/posts/welcome/index.html",
-      "/posts/papers/ACT.html"
+      "/notes/act/index.html",
+      "/ideas/emergency-policy/index.html",
+      "/experiments/exp-001-sample/index.html"
+    ]
+  },
+  {
+    "listing": "/ideas/index.html",
+    "items": [
+      "/ideas/emergency-policy/index.html"
+    ]
+  },
+  {
+    "listing": "/experiments/index.html",
+    "items": [
+      "/experiments/exp-001-sample/index.html"
+    ]
+  },
+  {
+    "listing": "/maps/index.html",
+    "items": [
+      "/maps/action-chunking.html"
+    ]
+  },
+  {
+    "listing": "/notes/index.html",
+    "items": [
+      "/notes/act/index.html"
     ]
   }
 ]

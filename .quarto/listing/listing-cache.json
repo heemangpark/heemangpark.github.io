@@ -1,7 +1,22 @@
 {
   "listingMap": {
+    "experiments/index.qmd": [
+      "*/index.qmd"
+    ],
+    "ideas/index.qmd": [
+      "*/index.qmd"
+    ],
+    "maps/index.qmd": [
+      "*.qmd",
+      "!index.qmd"
+    ],
+    "notes/index.qmd": [
+      "*/index.qmd"
+    ],
     "index.qmd": [
-      "posts"
+      "notes/*/index.qmd",
+      "ideas/*/index.qmd",
+      "experiments/*/index.qmd"
     ]
   }
 }

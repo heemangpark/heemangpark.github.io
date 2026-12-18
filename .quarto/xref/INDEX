@@ -1,17 +1,35 @@
 {
-  "posts/post-with-code/index.qmd": {
-    "index.html": "08eaa4f2"
-  },
-  "posts/welcome/index.qmd": {
-    "index.html": "7f611fb6"
-  },
   "about.qmd": {
-    "about.html": "2ca93669"
+    "about.html": "b7ff37fa"
+  },
+  "experiments/exp-001-sample/index.qmd": {
+    "index.html": "865e2383"
+  },
+  "experiments/index.qmd": {
+    "index.html": "39eef4d7"
+  },
+  "ideas/emergency-policy/index.qmd": {
+    "index.html": "dd2e1781"
+  },
+  "ideas/index.qmd": {
+    "index.html": "4c0bd7f6"
+  },
+  "questions.qmd": {
+    "questions.html": "dd5acbb4"
+  },
+  "maps/action-chunking.qmd": {
+    "action-chunking.html": "4b740ad5"
+  },
+  "maps/index.qmd": {
+    "index.html": "34d9b121"
+  },
+  "notes/act/index.qmd": {
+    "index.html": "31c45c12"
+  },
+  "notes/index.qmd": {
+    "index.html": "7415185f"
   },
   "index.qmd": {
-    "index.html": "ad4bfe52"
-  },
-  "posts/papers/ACT.qmd": {
-    "ACT.html": "820e82f2"
+    "index.html": "e088a72a"
   }
 }

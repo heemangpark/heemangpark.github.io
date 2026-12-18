@@ -1,2 +1,8 @@
 /.quarto/
+/_site/
+*_files/
+.DS_Store
+.ipynb_checkpoints/
+# _freeze/ 는 커밋한다 (CI에서 코드 재실행 방지)
+
 **/*.quarto_ipynb

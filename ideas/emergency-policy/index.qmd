@@ -1,0 +1,43 @@
+---
+title: "Emergency Policy (가칭)"
+date: 2026-12-18
+date-modified: last-modified
+categories: [real-time, action-chunking]
+description: "돌발 사건이 관측되면 main 청크 추론과 무관하게 즉시 반응용 청크를 만들어 merge/교체"
+---
+
+::: {.callout-note appearance="simple"}
+## 상태
+[open]{.badge .open}
+**출발한 질문**: [Open Questions › 반응성 · 실시간 추론](../../questions.qmd#realtime)
+:::
+
+## 동기
+
+<!-- TODO: FASTER 독해에서 나온 의문 정리 (출처 § 명시) -->
+
+## 가설
+
+<!-- TODO -->
+
+## 기존 연구와의 차이
+
+| 방법 | 무엇이 같은가 | 무엇이 다른가 |
+|---|---|---|
+| RTC | | |
+| FASTER | | |
+
+## 검증 계획
+
+- **최소 실험**:
+- **환경 / 모델 / 데이터**:
+- **지표**:
+- **반증 조건**:
+
+## 실험 기록
+
+- [EXP-001](../../experiments/exp-001-sample/index.qmd)
+
+## 로그
+
+- 2026-12-18: 생성

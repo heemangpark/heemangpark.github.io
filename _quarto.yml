@@ -1,14 +1,55 @@
 project:
   type: website
+  output-dir: _site
 
 website:
-  title: "Research & Notes"
+  title: "Heemang Park"
+  search: true
+  page-navigation: true
+  open-graph: true
+
   navbar:
+    left:
+      - text: Notes
+        menu:
+          - text: Paper Notes
+            href: notes/index.qmd
+          - text: Reading Maps
+            href: maps/index.qmd
+      - text: Research
+        menu:
+          - text: Questions
+            href: questions.qmd
+          - text: Ideas
+            href: ideas/index.qmd
+          - text: Experiments
+            href: experiments/index.qmd
     right:
-      - about.qmd
+      - text: About
+        href: about.qmd
+      - icon: github
+        href: https://github.com/heemangpark
+      - icon: linkedin
+        href: https://www.linkedin.com/in/heemang
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    lang: ko
     toc: true
-    code-fold: false
+    toc-depth: 3
+    number-sections: false
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: katex
+    citations-hover: true
+    footnotes-hover: true
+    reference-location: margin
+    link-external-newwindow: true
+
+bibliography: references.bib
+
+execute:
+  freeze: auto

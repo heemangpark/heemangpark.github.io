@@ -1,4 +1,0 @@
----
-title: "About me"
----
-This is the first post in a Quarto blog. Welcome!

@@ -1,0 +1,45 @@
+---
+title: "Action Chunking: 청크 예측에서 실시간 실행까지"
+description: "ACT부터 real-time VLA까지, 청크를 어떻게 만들고 이어 붙이고 제때 실행하는가"
+date: 2026-12-18
+date-modified: last-modified
+categories: [action-chunking]
+---
+
+::: {.callout-tip appearance="simple"}
+이 페이지는 **지도**다. 세부는 각 논문 노트에, 미해결 질문은 [Open Questions](../questions.qmd)에 둔다.
+:::
+
+## 흐름
+
+<!-- 묶음 기준은 초안. 읽은 논문이 늘면 재구성 -->
+
+```{mermaid}
+flowchart LR
+  subgraph A["청크 예측과 그 근거"]
+    ACT --> DP["Diffusion Policy"]
+    WhyAC["Why AC"]
+    EDC["AC & EDC"]
+  end
+  subgraph B["청크 간 결합 · 일관성"]
+    BID
+    RTC
+  end
+  subgraph C["실시간 · 반응성"]
+    FASTER
+    Reactive["VLA Reactive"]
+  end
+  A --> B --> C
+```
+
+## 축별 정리
+
+| 논문 | 청크 생성 | 청크 결합 / 실행 | 다루지 않은 것 | 노트 |
+|---|---|---|---|---|
+| ACT | | | | [→](../notes/act/index.qmd) |
+| Diffusion Policy | | | | |
+| <!-- TODO --> | | | | |
+
+## 이 지도에서 보이는 빈틈
+
+<!-- 표의 빈칸·공백에서 나온 질문 → questions.qmd -->

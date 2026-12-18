@@ -1,0 +1,42 @@
+---
+title: "EXP-001: 샘플 실험"
+date: 2026-12-18
+date-modified: last-modified
+categories: [real-time]
+description: "샘플 — 템플릿 구조 확인용"
+---
+
+::: {.callout-note appearance="simple"}
+## 요약
+- **검증하는 가설**: [Emergency Policy](../../ideas/emergency-policy/index.qmd) — <!-- TODO -->
+- **결론**: 불확실
+- **재현**: repo `URL` @ commit `TODO`
+:::
+
+## 목적
+
+## 설정
+
+| 항목 | 값 |
+|---|---|
+| 환경 / 태스크 | |
+| 모델 / 체크포인트 | |
+| 데이터 | |
+| 주요 하이퍼파라미터 | |
+| Seeds / 에피소드 수 | |
+| 하드웨어 | |
+
+## 결과
+
+```python
+# 실행되지 않는 예시 코드 블록 (하이라이트만).
+# 실행하려면 ```{python} 으로 바꾸고 로컬에서 quarto render 후 _freeze/를 커밋.
+import numpy as np
+success = {"baseline": 0.0, "ours": 0.0}
+```
+
+## 해석
+
+## 다음 단계
+
+- [ ]

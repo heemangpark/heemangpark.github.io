@@ -1,0 +1,17 @@
+---
+title: "Experiments"
+description: "아이디어 검증 실험 로그 — 설정, 결과, 해석"
+page-layout: full
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  field-display-names:
+    description: "결과 요약"
+  categories: true
+  filter-ui: true
+---
+
+새 실험: `scripts/new.sh exp <slug>` (템플릿: `_templates/experiment.qmd`)

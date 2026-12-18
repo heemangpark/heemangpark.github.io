@@ -1,14 +1,42 @@
 ---
 title: "Heemang Park"
-image: profile.jpg
+subtitle: "Research Engineer · Robot Learning"
+toc: false
 about:
-  template: jolla
+  template: trestles
+  image: assets/profile.jpg
   links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/heemang
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/heemangpark
+    - icon: envelope
+      text: Email
+      href: parkhm0826@gmail.com
+    - icon: file-earmark-pdf
+      text: CV
+      href: assets/cv.pdf
 ---
-Aim higher, Dive deeper.
+
+## Research Interests
+- Multi-agent System
+- Applicable AI for robotics
+- How to compose consistent and reactive actions
+
+## Experience
+- **CLOBOT** (2024.03 – 현재)  
+전문연구요원
+
+## Education
+- **KAIST** (2022.03 – 2024.02)  
+M.S. in Industrial & Systems Engineering
+
+- **Korea University** (2018.03 – 2022.02)  
+B.S. in Industrial and Management Engineering
+
+## Publications
+- **Learning to schedule in multi-agent pathfinding** (IROS 2023)
+- **NLNS-MASPF for solving Multi-Agent scheduling and Path-Finding** (IROS 2024)
+
+## Projects
+
+## Skills

@@ -1,0 +1,51 @@
+---
+title: "EXP-NNN: 실험 이름"
+date: YYYY-MM-DD
+date-modified: last-modified
+categories: [action-chunking]
+description: "결과 한 줄 (목록 표에 표시됨)"
+draft: true
+---
+
+::: {.callout-note appearance="simple"}
+## 요약
+- **검증하는 가설**: <!-- ideas/<slug> 링크 + 가설 문장 -->
+- **결론**: 지지 / 기각 / 불확실
+- **재현**: repo `URL` @ commit `abcdef0` · config `path/to/config.yaml`
+:::
+
+## 목적
+
+## 설정
+
+| 항목 | 값 |
+|---|---|
+| 환경 / 태스크 | |
+| 모델 / 체크포인트 | |
+| 데이터 | |
+| 주요 하이퍼파라미터 | |
+| Seeds / 에피소드 수 | |
+| 하드웨어 | |
+
+## 결과
+
+<!-- 표·그림. 그림 파일은 이 폴더에 함께 둔다: ![](fig-success-rate.png) -->
+
+| 조건 | 지표 1 | 지표 2 |
+|---|---|---|
+| baseline | | |
+| ours | | |
+
+<!--
+코드를 블로그에서 직접 실행하려면 ```{python} 셀을 쓴다.
+experiments/_metadata.yml의 freeze: auto 덕분에 로컬에서 한 번 렌더링한 결과(_freeze/)를
+커밋하면 GitHub Actions는 코드를 다시 실행하지 않는다.
+-->
+
+## 해석
+
+<!-- 결과가 가설에 대해 말해주는 것 / 말해주지 않는 것 -->
+
+## 다음 단계
+
+- [ ]

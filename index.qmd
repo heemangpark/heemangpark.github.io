@@ -1,13 +1,58 @@
 ---
-title: "quarto preview"
-listing:
-  contents: posts
-  feed: true
-  sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: false
-  filter-ui: false
+title: "Research Notes"
 page-layout: full
-title-block-banner: true
+toc: false
+listing:
+  - id: recent-notes
+    contents: "notes/*/index.qmd"
+    type: table
+    sort: "date desc"
+    max-items: 5
+    fields: [date, title, categories]
+    sort-ui: false
+    filter-ui: false
+  - id: recent-ideas
+    contents: "ideas/*/index.qmd"
+    type: table
+    sort: "date desc"
+    max-items: 3
+    fields: [date, title]
+    sort-ui: false
+    filter-ui: false
+  - id: recent-experiments
+    contents: "experiments/*/index.qmd"
+    type: table
+    sort: "date desc"
+    max-items: 3
+    fields: [date, title]
+    sort-ui: false
+    filter-ui: false
 ---
+
+## 최근 논문 노트
+
+::: {#recent-notes}
+:::
+
+[전체 보기 →](notes/index.qmd)
+
+:::: {.columns}
+
+::: {.column width="48%"}
+## 최근 아이디어
+
+::: {#recent-ideas}
+:::
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+## 최근 실험
+
+::: {#recent-experiments}
+:::
+:::
+
+::::

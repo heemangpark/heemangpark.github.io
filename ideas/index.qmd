@@ -1,0 +1,15 @@
+---
+title: "Ideas"
+description: "Open Questions에서 출발한 가설과 연구 아이디어"
+page-layout: full
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  categories: true
+  filter-ui: true
+---
+
+새 아이디어: `scripts/new.sh idea <slug>` (템플릿: `_templates/idea.qmd`)

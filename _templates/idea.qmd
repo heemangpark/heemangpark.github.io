@@ -1,0 +1,43 @@
+---
+title: "아이디어 이름"
+date: YYYY-MM-DD
+date-modified: last-modified
+categories: [action-chunking]
+description: "한 줄 가설"
+draft: true
+---
+
+::: {.callout-note appearance="simple"}
+## 상태
+[open]{.badge .open} <!-- open · testing · dropped · done -->
+**출발한 질문**: <!-- questions.qmd 항목 / 논문 노트 링크 -->
+:::
+
+## 동기
+
+<!-- 어떤 관찰·의문에서 시작했나. 기존 방법이 무엇을 못 하는가 (출처 명시) -->
+
+## 가설
+
+<!-- 검증 가능한 한 문장: "X 조건에서 A는 B보다 C 지표가 높다" -->
+
+## 기존 연구와의 차이
+
+| 방법 | 무엇이 같은가 | 무엇이 다른가 |
+|---|---|---|
+| | | |
+
+## 검증 계획
+
+- **최소 실험**: <!-- 가장 싸게 가설을 깨볼 수 있는 실험 -->
+- **환경 / 모델 / 데이터**:
+- **지표**:
+- **반증 조건**: <!-- 어떤 결과가 나오면 가설을 버리는가 -->
+
+## 실험 기록
+
+- <!-- → experiments/<slug>/index.qmd -->
+
+## 로그
+
+- YYYY-MM-DD: 생성

@@ -1,0 +1,5 @@
+# notes/ 아래 모든 문서에 적용되는 기본값
+toc: true
+toc-depth: 3
+title-block-banner: false
+code-fold: true

@@ -1,0 +1,12 @@
+---
+title: "Questions"
+date-modified: last-modified
+toc: true
+---
+🟢 Open 🟡 Exploring ⚪ Answered
+
+🟢 최적 chunk 길이·실행 길이는 태스크에 따라 어떻게 정해야 하는가
+
+🟢 Temporal ensembling의 평균화가 multimodal action에서 mode averaging을 일으키는가
+
+🟡 새로운 돌발 사건에 main policy의 추론 주기와 무관하게 즉시 반응할 수 있는가
