@@ -1,30 +1,303 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "quarto preview",
+    "objectID": "experiments/index.html",
+    "href": "experiments/index.html",
+    "title": "Experiments",
     "section": "",
-    "text": "TBD\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAbout me\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nACT\n\n\n\nLearning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "새 실험: scripts/new.sh exp &lt;slug&gt; (템플릿: _templates/experiment.qmd)\n\n\n\n\n\n\n\n\n   \n    \n    \n      정렬\n      디폴트\n      \n        날짜 - 날짜(오름차순)\n      \n      \n        날짜 - 날짜(내림차순)\n      \n      \n        제목\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n날짜\n\n\n\n제목\n\n\n\n결과 요약\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 12. 18.\n\n\nEXP-001: 샘플 실험\n\n\n샘플 — 템플릿 구조 확인용\n\n\nreal-time\n\n\n\n\n\n\n일치 없음"
   },
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "About me",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research Notes",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!"
+    "text": "날짜\n\n\n\n제목\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 11. 1.\n\n\nACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\naction-chunking, imitation-learning\n\n\n\n\n\n\n일치 없음\n\n전체 보기 →"
+  },
+  {
+    "objectID": "index.html#최근-논문-노트",
+    "href": "index.html#최근-논문-노트",
+    "title": "Research Notes",
+    "section": "",
+    "text": "날짜\n\n\n\n제목\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 11. 1.\n\n\nACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\naction-chunking, imitation-learning\n\n\n\n\n\n\n일치 없음\n\n전체 보기 →"
+  },
+  {
+    "objectID": "index.html#최근-아이디어",
+    "href": "index.html#최근-아이디어",
+    "title": "Research Notes",
+    "section": "최근 아이디어",
+    "text": "최근 아이디어\n\n\n\n\n\n\n날짜\n\n\n\n제목\n\n\n\n\n\n\n\n\n2026. 12. 18.\n\n\nEmergency Policy (가칭)\n\n\n\n\n\n\n일치 없음"
+  },
+  {
+    "objectID": "index.html#최근-실험",
+    "href": "index.html#최근-실험",
+    "title": "Research Notes",
+    "section": "최근 실험",
+    "text": "최근 실험\n\n\n\n\n\n\n날짜\n\n\n\n제목\n\n\n\n\n\n\n\n\n2026. 12. 18.\n\n\nEXP-001: 샘플 실험\n\n\n\n\n\n\n일치 없음"
+  },
+  {
+    "objectID": "maps/action-chunking.html",
+    "href": "maps/action-chunking.html",
+    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
+    "section": "",
+    "text": "이 페이지는 지도다. 세부는 각 논문 노트에, 미해결 질문은 Open Questions에 둔다."
+  },
+  {
+    "objectID": "maps/action-chunking.html#흐름",
+    "href": "maps/action-chunking.html#흐름",
+    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
+    "section": "흐름",
+    "text": "흐름\n\n\n\n\n\n\n\nflowchart LR\n  subgraph A[\"청크 예측과 그 근거\"]\n    ACT --&gt; DP[\"Diffusion Policy\"]\n    WhyAC[\"Why AC\"]\n    EDC[\"AC & EDC\"]\n  end\n  subgraph B[\"청크 간 결합 · 일관성\"]\n    BID\n    RTC\n  end\n  subgraph C[\"실시간 · 반응성\"]\n    FASTER\n    Reactive[\"VLA Reactive\"]\n  end\n  A --&gt; B --&gt; C"
+  },
+  {
+    "objectID": "maps/action-chunking.html#축별-정리",
+    "href": "maps/action-chunking.html#축별-정리",
+    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
+    "section": "축별 정리",
+    "text": "축별 정리\n\n\n\n논문\n청크 생성\n청크 결합 / 실행\n다루지 않은 것\n노트\n\n\n\n\nACT\n\n\n\n→\n\n\nDiffusion Policy"
+  },
+  {
+    "objectID": "maps/action-chunking.html#이-지도에서-보이는-빈틈",
+    "href": "maps/action-chunking.html#이-지도에서-보이는-빈틈",
+    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
+    "section": "이 지도에서 보이는 빈틈",
+    "text": "이 지도에서 보이는 빈틈"
+  },
+  {
+    "objectID": "questions.html",
+    "href": "questions.html",
+    "title": "Questions",
+    "section": "",
+    "text": "🟢 Open 🟡 Exploring ⚪ Answered\n🟢 최적 chunk 길이·실행 길이는 태스크에 따라 어떻게 정해야 하는가\n🟢 Temporal ensembling의 평균화가 multimodal action에서 mode averaging을 일으키는가\n🟡 새로운 돌발 사건에 main policy의 추론 주기와 무관하게 즉시 반응할 수 있는가"
+  },
+  {
+    "objectID": "notes/act/index.html",
+    "href": "notes/act/index.html",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "",
+    "text": "노트메타\n\n\n\n\n논문: arXiv · (Zhao 기타 2023년)\n읽은 범위: 전체\n상태: done"
+  },
+  {
+    "objectID": "notes/act/index.html#tldr",
+    "href": "notes/act/index.html#tldr",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "TL;DR",
+    "text": "TL;DR"
+  },
+  {
+    "objectID": "notes/act/index.html#문제-설정",
+    "href": "notes/act/index.html#문제-설정",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "문제 설정",
+    "text": "문제 설정\n\n풀려는 문제:\n기존 방법의 한계 (저자 주장):\n가정·범위:"
+  },
+  {
+    "objectID": "notes/act/index.html#핵심-아이디어와-방법",
+    "href": "notes/act/index.html#핵심-아이디어와-방법",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "핵심 아이디어와 방법",
+    "text": "핵심 아이디어와 방법"
+  },
+  {
+    "objectID": "notes/act/index.html#주장과-근거",
+    "href": "notes/act/index.html#주장과-근거",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "주장과 근거",
+    "text": "주장과 근거\n\n\n\n\n\n\n\n\n주장\n근거 (§ / Fig / Tab)\n내 평가\n\n\n\n\nChunking이 compounding error를 줄인다\n\n\n\n\nTemporal ensembling이 jerky motion을 줄인다"
+  },
+  {
+    "objectID": "notes/act/index.html#연구자의-사고방식",
+    "href": "notes/act/index.html#연구자의-사고방식",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "연구자의 사고방식",
+    "text": "연구자의 사고방식"
+  },
+  {
+    "objectID": "notes/act/index.html#의문점-한계",
+    "href": "notes/act/index.html#의문점-한계",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "의문점 · 한계",
+    "text": "의문점 · 한계\n\n매 스텝 예측 + temporal ensembling 하에서도 compounding error 감소를 주장할 수 있는가\n고정된 chunk 길이와 ensembling 가중치가 길이·난이도가 다른 태스크에서도 유효한가\n평균화가 multimodal action에서 mode averaging을 일으키지 않는가 → Open Questions"
+  },
+  {
+    "objectID": "notes/act/index.html#파생-아이디어",
+    "href": "notes/act/index.html#파생-아이디어",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "파생 아이디어",
+    "text": "파생 아이디어"
+  },
+  {
+    "objectID": "notes/act/index.html#관련-논문",
+    "href": "notes/act/index.html#관련-논문",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "관련 논문",
+    "text": "관련 논문\n\nDiffusion Policy (Chi 기타 2023년) — 같은 청크 예측, 다른 실행 방식(부분 실행 후 재계획)"
+  },
+  {
+    "objectID": "notes/act/index.html#references",
+    "href": "notes/act/index.html#references",
+    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "section": "References",
+    "text": "References\n\n\nChi, Cheng, Siyuan Feng, Yilun Du, 기타. 2023년. “Diffusion Policy: Visuomotor Policy Learning via Action Diffusion”. Robotics: Science and Systems (RSS).\n\n\nZhao, Tony Z., Vikash Kumar, Sergey Levine, 와/과 Chelsea Finn. 2023년. “Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware”. Robotics: Science and Systems (RSS)."
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html",
+    "href": "ideas/emergency-policy/index.html",
+    "title": "Emergency Policy (가칭)",
+    "section": "",
+    "text": "노트상태\n\n\n\nopen 출발한 질문: Open Questions › 반응성 · 실시간 추론"
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html#동기",
+    "href": "ideas/emergency-policy/index.html#동기",
+    "title": "Emergency Policy (가칭)",
+    "section": "동기",
+    "text": "동기"
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html#가설",
+    "href": "ideas/emergency-policy/index.html#가설",
+    "title": "Emergency Policy (가칭)",
+    "section": "가설",
+    "text": "가설"
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html#기존-연구와의-차이",
+    "href": "ideas/emergency-policy/index.html#기존-연구와의-차이",
+    "title": "Emergency Policy (가칭)",
+    "section": "기존 연구와의 차이",
+    "text": "기존 연구와의 차이\n\n\n\n방법\n무엇이 같은가\n무엇이 다른가\n\n\n\n\nRTC\n\n\n\n\nFASTER"
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html#검증-계획",
+    "href": "ideas/emergency-policy/index.html#검증-계획",
+    "title": "Emergency Policy (가칭)",
+    "section": "검증 계획",
+    "text": "검증 계획\n\n최소 실험:\n환경 / 모델 / 데이터:\n지표:\n반증 조건:"
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html#실험-기록",
+    "href": "ideas/emergency-policy/index.html#실험-기록",
+    "title": "Emergency Policy (가칭)",
+    "section": "실험 기록",
+    "text": "실험 기록\n\nEXP-001"
+  },
+  {
+    "objectID": "ideas/emergency-policy/index.html#로그",
+    "href": "ideas/emergency-policy/index.html#로그",
+    "title": "Emergency Policy (가칭)",
+    "section": "로그",
+    "text": "로그\n\n2026-12-18: 생성"
+  },
+  {
+    "objectID": "ideas/index.html",
+    "href": "ideas/index.html",
+    "title": "Ideas",
+    "section": "",
+    "text": "새 아이디어: scripts/new.sh idea &lt;slug&gt; (템플릿: _templates/idea.qmd)\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\nEmergency Policy (가칭)\n\n\n\nreal-time\n\naction-chunking\n\n\n\n\n돌발 사건이 관측되면 main 청크 추론과 무관하게 즉시 반응용 청크를 만들어 merge/교체\n\n\n\n\n\n\n\n\n18.\n\n\n\n\n:::\n:::\n:::\n일치 없음\n:::\n:::"
+  },
+  {
+    "objectID": "notes/index.html",
+    "href": "notes/index.html",
+    "title": "Paper Notes",
+    "section": "",
+    "text": "새 노트: scripts/new.sh note &lt;slug&gt; (템플릿: _templates/paper-note.qmd)\n\n\n\n\n\n\n   \n    \n    \n      정렬\n      디폴트\n      \n        읽은 날 - 날짜(오름차순)\n      \n      \n        읽은 날 - 날짜(내림차순)\n      \n      \n        제목\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n읽은 날\n\n\n\n제목\n\n\n\n논문\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 11. 1.\n\n\nACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\nZhao et al. · RSS 2023\n\n\naction-chunking, imitation-learning\n\n\n\n\n\n\n일치 없음"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "Heemang Park",
     "section": "",
-    "text": "Aim higher, Dive deeper."
+    "text": "Multi-agent System\nApplicable AI for robotics\nHow to compose consistent and reactive actions"
   },
   {
-    "objectID": "posts/papers/ACT.html",
-    "href": "posts/papers/ACT.html",
-    "title": "ACT",
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "Heemang Park",
     "section": "",
-    "text": "Paper\n고정밀 로봇 제어를 학습(IL)으로 풀려고 한다. 이를 위해서는 IL(BC)의 고질적인 compounding error를 해결해야 하고, 그 방법으로 chunking을 도입했다. chunking은 effective horizon을 줄이는 효과가 있다. 또한 chunking은 휴먼 데모 안의 비-마코비안 행동(멈춤)을 causal confusion 이슈 없이 극복할 수 있다. 다만 naive한 chunking은 로봇 행동을 jerky하게 만들기 때문에, 매 타임 스텝 policy를 쿼리해 여러 청크를 오버랩하고 TE로 합쳤다. 인접한 타임 스텝끼리 묶어(가로축) bias를 유발하는 보통의 스무딩과 달리, TE는 같은 타임 스텝의 액션을 묶는다(세로축). 마지막으로 노이지한 사람의 데모를 학습하기 위해, 인코더가 스타일 변수 z를 뽑아 디코더에 전달하는 CVAE 아키텍처를 사용했다.\n\n\nMe\n1. TE를 적용해도 여전히 compounding error를 억제할 수 있는가?\nACT는 effective horizon이 청크 길이에 반비례해 감소하므로 IL의 compounding error를 줄일 수 있다고 한다. 이는 chunking을 naive하게 적용할 때(길이 k인 청크를 k 스텝마다 예측해 policy 쿼리 횟수를 k배만큼 줄이는 방식)의 효과다. 그러나 실제로 ACT는 로봇의 움직임이 끊기고 불안정하다는 이유로, 매 타임 스텝 policy가 액션 청크를 생성하고 그 청크들을 앙상블하는 방법(temporal ensembling)을 택한다. 이렇게 매 타임 스텝 policy가 추론하면 effective horizon은 다시 전체 길이만큼 늘어난다. 따라서 ACT가 어떤 근거로 IL의 compounding error를 억제할 수 있다고 주장하는지 불분명하다. TE를 적용해도 compounding error가 억제되는 별도의 메커니즘이 있는가?\n2. TE 가중치 m과 청크 길이 k\nTE에서 가장 오래된 예측 액션에 가중치를 가장 크게 주는 이유가 설명돼 있지 않다. 또한 m 값에 따른 실험 결과가 없어, 논문에서 검증한 태스크 외에 더 다양한 길이와 난이도의 작업에서도 ACT가 유효하게 작동할지 의문이다. 청크 길이 k는 1~400으로 바꿔 가며 실험한 결과가 있지만, 4개 세팅의 평균만 보고해 태스크별 차이를 알 수 없고, 태스크마다 최적의 m과 k가 있는지(있다면 무엇인지) 확인하지 않았다.\n3. 안정성에 대해 충분하지 않은 설명\nnaive chunking 대신 TE 구조를 도입한 이유가 움직임의 jerk인데, 두 방법 사이에 smoothness가 얼마나 차이 나는지에 대한 지표가 없다. naive chunking은 정량적으로 얼마나 jerky했는가? 그리고 안정성을 어떻게 측정할 것인가?\n4. mode averaging\nTE의 평균화가 서로 다른 분포의 액션 간 mode를 섞어 성능을 떨어뜨리는가? CVAE는 추론 단계에서 z=0일 때 관측당 출력이 하나라는 것(deterministic)만 보장한다. 서로 다른 관측에서 나온 청크가 같은 mode에 속한다는 보장은 없다."
+    "text": "Multi-agent System\nApplicable AI for robotics\nHow to compose consistent and reactive actions"
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "Heemang Park",
+    "section": "Experience",
+    "text": "Experience\n\nCLOBOT (2024.03 – 현재)\n전문연구요원"
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Heemang Park",
+    "section": "Education",
+    "text": "Education\n\nKAIST (2022.03 – 2024.02)\nM.S. in Industrial & Systems Engineering\nKorea University (2018.03 – 2022.02)\nB.S. in Industrial and Management Engineering"
+  },
+  {
+    "objectID": "about.html#publications",
+    "href": "about.html#publications",
+    "title": "Heemang Park",
+    "section": "Publications",
+    "text": "Publications\n\nLearning to schedule in multi-agent pathfinding (IROS 2023)\nNLNS-MASPF for solving Multi-Agent scheduling and Path-Finding (IROS 2024)"
+  },
+  {
+    "objectID": "about.html#projects",
+    "href": "about.html#projects",
+    "title": "Heemang Park",
+    "section": "Projects",
+    "text": "Projects"
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "Heemang Park",
+    "section": "Skills",
+    "text": "Skills"
+  },
+  {
+    "objectID": "maps/index.html",
+    "href": "maps/index.html",
+    "title": "Reading Maps",
+    "section": "",
+    "text": "Action Chunking: 청크 예측에서 실시간 실행까지\n\n\nACT부터 real-time VLA까지, 청크를 어떻게 만들고 이어 붙이고 제때 실행하는가\n\n\n\n\n\n18.\n\n\n\n\n:::\n\n:::\n:::\n일치 없음\n:::\n:::"
+  },
+  {
+    "objectID": "experiments/exp-001-sample/index.html",
+    "href": "experiments/exp-001-sample/index.html",
+    "title": "EXP-001: 샘플 실험",
+    "section": "",
+    "text": "노트요약\n\n\n\n\n검증하는 가설: Emergency Policy — \n결론: 불확실\n재현: repo URL @ commit TODO"
+  },
+  {
+    "objectID": "experiments/exp-001-sample/index.html#목적",
+    "href": "experiments/exp-001-sample/index.html#목적",
+    "title": "EXP-001: 샘플 실험",
+    "section": "목적",
+    "text": "목적"
+  },
+  {
+    "objectID": "experiments/exp-001-sample/index.html#설정",
+    "href": "experiments/exp-001-sample/index.html#설정",
+    "title": "EXP-001: 샘플 실험",
+    "section": "설정",
+    "text": "설정\n\n\n\n항목\n값\n\n\n\n\n환경 / 태스크\n\n\n\n모델 / 체크포인트\n\n\n\n데이터\n\n\n\n주요 하이퍼파라미터\n\n\n\nSeeds / 에피소드 수\n\n\n\n하드웨어"
+  },
+  {
+    "objectID": "experiments/exp-001-sample/index.html#결과",
+    "href": "experiments/exp-001-sample/index.html#결과",
+    "title": "EXP-001: 샘플 실험",
+    "section": "결과",
+    "text": "결과\n# 실행되지 않는 예시 코드 블록 (하이라이트만).\n# 실행하려면 ```{python} 으로 바꾸고 로컬에서 quarto render 후 _freeze/를 커밋.\nimport numpy as np\nsuccess = {\"baseline\": 0.0, \"ours\": 0.0}"
+  },
+  {
+    "objectID": "experiments/exp-001-sample/index.html#해석",
+    "href": "experiments/exp-001-sample/index.html#해석",
+    "title": "EXP-001: 샘플 실험",
+    "section": "해석",
+    "text": "해석"
+  },
+  {
+    "objectID": "experiments/exp-001-sample/index.html#다음-단계",
+    "href": "experiments/exp-001-sample/index.html#다음-단계",
+    "title": "EXP-001: 샘플 실험",
+    "section": "다음 단계",
+    "text": "다음 단계\n\n[ ]"
   }
 ]

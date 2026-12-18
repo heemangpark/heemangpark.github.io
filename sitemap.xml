@@ -1,19 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://heemangpark.github.io/index.html</loc>
-    <lastmod>2026-12-16T16:49:09.738Z</lastmod>
+    <loc>https://heemangpark.github.io/experiments/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
   </url>
   <url>
-    <loc>https://heemangpark.github.io/posts/welcome/index.html</loc>
-    <lastmod>2026-12-16T16:47:39.512Z</lastmod>
+    <loc>https://heemangpark.github.io/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/maps/action-chunking.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/questions.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/notes/act/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/ideas/emergency-policy/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/ideas/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/notes/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
   </url>
   <url>
     <loc>https://heemangpark.github.io/about.html</loc>
-    <lastmod>2026-12-16T16:51:50.503Z</lastmod>
+    <lastmod>2026-12-18T16:11:15.474Z</lastmod>
   </url>
   <url>
-    <loc>https://heemangpark.github.io/posts/papers/ACT.html</loc>
-    <lastmod>2026-12-16T16:38:12.394Z</lastmod>
+    <loc>https://heemangpark.github.io/maps/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
+  </url>
+  <url>
+    <loc>https://heemangpark.github.io/experiments/exp-001-sample/index.html</loc>
+    <lastmod>2026-12-18T16:11:15.485Z</lastmod>
   </url>
 </urlset>
