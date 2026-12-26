@@ -1,0 +1,25 @@
+---
+title: "FASTER"
+subtitle: "FASTER: Rethinking Real-Time Flow VLAs"
+venue: "NeurIPS 2026"
+order: 8
+categories: [action-chunking, real-time, VLA]
+---
+
+[NeurIPS 2026 · [arXiv](https://arxiv.org/abs/2603.19199)]{.paper-link}
+
+## Brief Summary
+
+기존의 실시간 실행 방법들은 ‘stop and wait’ 이슈를 해결하기 위해 비동기 파이프라인을 제안한다. 비동기 방식에서 로봇은 현재 청크를 전부 소모하기 전에 다음 추론을 시작하여 청크 사이의 공백을 메우고 동작의 연속성을 강화한다. 그러나 이러한 방법들은 ‘반응성’을 간과한다(RTC와 같은 방법의 한계를 지적).
+
+본 논문은 갑작스러운 외부 사건이 유니폼 분포를 따를 때 sync, async 방식 각각을 분석해 reaction time이 주로 추론 지연 시간에 큰 영향을 받는 것을 밝힌다. 이어서 시스템 반응성의 핵심은 처음 액션을 생성해 실행하는 데까지 걸리는 시간: Time to First Action(TTFA)라고 주장한다.
+
+TTFA를 줄이기 위해 FASTER는 Horizon-Aware Schedule(HAS)을 제안한다. HAS는 동일한 청크 안에서도 앞쪽 액션들이 디노이징 스텝 중 noise에서 estimated clean action으로 향하는 straightness가 더 크며, 디노이징 스텝 초반과 후반에 생성한 estimated clean action의 차이가 작다는 근거(Figure 3)를 토대로, 앞쪽 액션들은 더 빠른 샘플링 스텝만에 결과로 내보내고, 뒤의 액션들은 나중 스텝에 내보내는 인덱스 기반 스케줄링이다.
+
+그러나 기존 VLA들은 상수 스케줄링에 맞춰 최적화됐기 때문에 인덱스 기반 HAS로 전환 시 파인튜닝 갭이 크고, 앞쪽 액션들은 대부분 HAS에 따라 노이즈가 섞이지 않은 정답이 학습 중 모델에게 그대로 입력될 확률이 높아 학습이 쉽게 붕괴한다고 한다. 따라서 저자들은 실제 적용에는 학습 배치에서 HAS와 원래의 상수 스케줄링 각각으로부터 p, 1-p 확률로 청크를 샘플링하는 혼합 스케줄을 사용했다. 또한 HAS는 Training-time RTC의 액션 컨디셔닝 전략과도 자연스럽게 이어진다고 한다.
+
+## Thoughts
+
+1. 직관적으로 저자들이 주장하는 알고리즘의 근거를 수학적으로 시각화한 자료가 인상적이다. 메이저 컨퍼런스 페이퍼에도 연구진이 주장하는 문제 상황, 방법론의 효과가 정량적인 자료 없이 말이나 추정으로 쓰여 있는 경우가 꽤 많은데 읽는 입장에서 설득력을 높이는 좋은 장치인 것 같다. 이후 연구에 꼭 활용해야겠다.
+2. 청크의 consistency, reactivity를 다룬 여러 논문을 읽었지만, FASTER에서도 inter-chunk discontinuity를 구체적으로 측정하지 않았다. 청크 사이의 discontinuity를 어떻게 측정할 수 있으며(육안으로 jerk 확인 외) 그것이 구체적으로 어떻게 모델 동작의 distributional shift로 이어지는지 확인할 수 있나?
+3. 앞쪽 액션을 상대적으로 빠른 디노이징 스텝만에 꺼내는 HAS 특성상, 반대로 긴 텀을 두거나 과거의 기억과 이력을 참고해야 하는 작업에서는 어떤 이슈가 있고, 있다면 어떻게 개선할 수 있을지?

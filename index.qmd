@@ -1,58 +1,63 @@
 ---
-title: "Research Notes"
-page-layout: full
+title: "Heemang Park"
+body-classes: home
 toc: false
-listing:
-  - id: recent-notes
-    contents: "notes/*/index.qmd"
-    type: table
-    sort: "date desc"
-    max-items: 5
-    fields: [date, title, categories]
-    sort-ui: false
-    filter-ui: false
-  - id: recent-ideas
-    contents: "ideas/*/index.qmd"
-    type: table
-    sort: "date desc"
-    max-items: 3
-    fields: [date, title]
-    sort-ui: false
-    filter-ui: false
-  - id: recent-experiments
-    contents: "experiments/*/index.qmd"
-    type: table
-    sort: "date desc"
-    max-items: 3
-    fields: [date, title]
-    sort-ui: false
-    filter-ui: false
 ---
 
-## 최근 논문 노트
+::: {.profile}
+```{=html}
+<img class="profile-photo" src="assets/profile.jpg" alt="Heemang Park">
+```
 
-::: {#recent-notes}
-:::
+::: {.profile-text}
+```{=html}
+<h1 class="name">Heemang Park</h1>
+```
 
-[전체 보기 →](notes/index.qmd)
+[Research Engineer · Robot Learning]{.role}
 
-:::: {.columns}
+<!-- TODO: 2~3문장 자기소개. 무엇을 연구하는지, 지금 어디에 있는지 -->
 
-::: {.column width="48%"}
-## 최근 아이디어
-
-::: {#recent-ideas}
-:::
-:::
-
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%"}
-## 최근 실험
-
-::: {#recent-experiments}
+[[GitHub](https://github.com/heemangpark) [LinkedIn](https://www.linkedin.com/in/LINKEDIN_ID) [Email](mailto:parkhm0826@gmail.com) [CV](assets/cv.pdf)]{.links}
 :::
 :::
 
-::::
+## Research Interests
+
+- Multi-agent System
+- Applicable AI for robotics
+- Real-time · asynchronous VLA
+
+## Experience & Education
+
+::: {.cv-item}
+[CLOBOT]{.cv-org} [2024.03 – 현재]{.cv-when}
+
+전문연구요원
+:::
+
+::: {.cv-item}
+[KAIST]{.cv-org} [2022.03 – 2024.02]{.cv-when}
+
+M.S. in Industrial & Systems Engineering
+:::
+
+::: {.cv-item}
+[Korea University]{.cv-org} [2018.03 – 2022.02]{.cv-when}
+
+B.S. in Industrial and Management Engineering
+:::
+
+## Publications
+
+::: {.cv-item}
+[[NLNS-MASPF for solving Multi-Agent scheduling and Path-Finding](https://doi.org/10.1109/IROS58592.2024.10802133)]{.cv-org} [IROS 2024]{.cv-when}
+
+**Heemang Park**, Kyuree Ahn, Jinkyoo Park
+:::
+
+::: {.cv-item}
+[[Learning to schedule in multi-agent pathfinding](https://doi.org/10.1109/IROS55552.2023.10342073)]{.cv-org} [IROS 2023]{.cv-when}
+
+Kyuree Ahn, **Heemang Park**, Jinkyoo Park
+:::

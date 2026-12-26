@@ -1,0 +1,7 @@
+---
+title: "Research"
+listing:
+  contents: "*/index.qmd"
+  template: ../styles/_listing.ejs.md
+  sort: "order"
+---

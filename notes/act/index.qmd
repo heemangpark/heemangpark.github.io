@@ -1,59 +1,22 @@
 ---
-title: "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware"
-subtitle: "Zhao et al. · RSS 2023"
-date: 2026-11-01            # TODO: 실제 날짜
-date-modified: last-modified
+title: "ACT"
+subtitle: "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware"
+venue: "RSS 2023"
+order: 1
 categories: [action-chunking, imitation-learning]
-description: "샘플 노트 — 템플릿 구조 확인용. 내용을 채운 뒤 사용"
 ---
 
-::: {.callout-note appearance="simple"}
-## 메타
-- **논문**: [arXiv](https://arxiv.org/abs/2304.13705) · [@zhao2023act]
-- **읽은 범위**: 전체
-- **상태**: [done]{.badge .done}
-:::
+[RSS 2023 · [arXiv](https://arxiv.org/abs/2304.13705)]{.paper-link}
 
-## TL;DR
+## Brief Summary
 
-<!-- TODO -->
+고정밀 로봇 제어를 학습 기반으로 풀기 위해 IL(BC)의 흔한 컴파운딩 에러를 해결해야 한다. ACT는 이를 위해 action chunking을 도입했다. 청킹은 effective horizon을 줄이는 효과가 있으며, 휴먼 데모 안의 비-마코비안 행동(멈춤)을 causal confusion 이슈 없이 극복할 수 있다고 한다.
 
-## 문제 설정
+다만 naive한 청킹은 로봇 행동이 jerk하게 만들기 때문에, 매 타임 스텝 policy를 쿼리해 얻은 여러 시점의 청크들을 오버랩하고 이를 temporal ensemble했다. 보통의 스무딩이 인접한 타임 스텝끼리 묶어(가로축) bias를 유발하는 것과 달리, TE는 같은 타임 스텝의 액션을 묶는다(세로축). 마지막으로 noisy한 사람의 데모를 학습하기 위해, 인코더가 스타일 변수 z를 뽑아 디코더에 전달하는 CVAE 아키텍처를 사용했다.
 
-- **풀려는 문제**:
-- **기존 방법의 한계 (저자 주장)**:
-- **가정·범위**:
+## Thoughts
 
-## 핵심 아이디어와 방법
-
-<!-- TODO: action chunking, temporal ensembling, CVAE -->
-
-## 주장과 근거
-
-| 주장 | 근거 (§ / Fig / Tab) | 내 평가 |
-|---|---|---|
-| Chunking이 compounding error를 줄인다 | <!-- § --> | <!-- TE 하에서도 성립하는가? --> |
-| Temporal ensembling이 jerky motion을 줄인다 | <!-- § --> | <!-- jerk 정량화 여부 --> |
-
-## 연구자의 사고방식
-
-<!-- TODO -->
-
-## 의문점 · 한계
-
-1. 매 스텝 예측 + temporal ensembling 하에서도 compounding error 감소를 주장할 수 있는가
-2. 고정된 chunk 길이와 ensembling 가중치가 길이·난이도가 다른 태스크에서도 유효한가
-3. 평균화가 multimodal action에서 mode averaging을 일으키지 않는가 → [Open Questions](../../questions.qmd)
-
-## 파생 아이디어
-
-- <!-- TODO -->
-
-## 관련 논문
-
-- Diffusion Policy [@chi2023diffusion] — 같은 청크 예측, 다른 실행 방식(부분 실행 후 재계획)
-
-## References
-
-::: {#refs}
-:::
+1. **ACT는 어떻게 compounding error를 줄이는가?** ACT는 effective horizon이 청크 길이에 반비례해 감소하므로 IL의 컴파운딩 에러를 줄일 수 있다고 한다. 이는 청킹을 naive하게 적용할 때(청크를 k스텝마다 예측해 policy 쿼리 횟수를 k배 줄이는)의 효과다. 그러나 실제 ACT는 로봇의 움직임이 끊어진다는 이유로 매 스텝 policy가 청크를 추론하고, 추론한 청크들을 앙상블한다. Policy가 매 스텝 추론하면 effective horizon이 다시 늘어나지 않나? ACT에게 effective horizon 줄이는 것 외에 IL 컴파운딩 에러를 감소시키는 요인이 뭐가 있는지?
+2. **앙상블 가중치와 청크 길이에 대한 분석** 여러 시점에서 생성된 청크들을 앙상블할 때, 가장 오래전에 생성된 액션에 가장 크게 가중치를 부여하는 이유가 뭘까? 또한 m에 따른 성능 분석(실험, 수식)이 없다. 논문에서 검증한 태스크 외에 더 다양한 길이와 난이도의 작업에서도 ACT가 유효하게 작동할지? 청크 길이를 1~400으로 설정하며 실험한 결과는 있지만, 4개 설정의 평균만 기록해서 작업마다 최적의 m과 k가 있는지(있다면 무엇인지) 나타나지 않는다.
+3. **앙상블 도입의 근거로서 '안정성'에 대한 부족한 설명** naive chunking 대신 TE 구조를 도입한 이유가 움직임의 jerk인데, 두 방법 사이에 smoothness가 얼마나 차이 나는지에 대한 지표가 없다. naive chunking은 정량적으로 얼마나 jerk한가? 안정성이라는 항목을 어떻게 측정할 수 있을까?
+4. **action mode averaging** 앙상블이 야기하는 액션의 평균화가 액션 간 mode를 섞어 성능을 떨어뜨리는가? 서로 다른 관측에서 나온 청크가 같은 mode에 속한다는 보장은 없지 않나?

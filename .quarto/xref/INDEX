@@ -1,35 +1,35 @@
 {
-  "about.qmd": {
-    "about.html": "b7ff37fa"
+  "notes/vla-reactive/index.qmd": {
+    "index.html": "9553a11e"
   },
-  "experiments/exp-001-sample/index.qmd": {
-    "index.html": "865e2383"
+  "notes/rtc/index.qmd": {
+    "index.html": "48975e62"
   },
-  "experiments/index.qmd": {
-    "index.html": "39eef4d7"
+  "notes/faster/index.qmd": {
+    "index.html": "fed576ac"
   },
-  "ideas/emergency-policy/index.qmd": {
-    "index.html": "dd2e1781"
+  "notes/ac-and-edc/index.qmd": {
+    "index.html": "dd86b88b"
   },
-  "ideas/index.qmd": {
-    "index.html": "4c0bd7f6"
+  "notes/diffusion-policy/index.qmd": {
+    "index.html": "b796e23c"
   },
-  "questions.qmd": {
-    "questions.html": "dd5acbb4"
+  "notes/bid/index.qmd": {
+    "index.html": "3ffdeea4"
   },
-  "maps/action-chunking.qmd": {
-    "action-chunking.html": "4b740ad5"
+  "notes/why-ac/index.qmd": {
+    "index.html": "5d404ce7"
   },
-  "maps/index.qmd": {
-    "index.html": "34d9b121"
+  "research/index.qmd": {
+    "index.html": "ab2eb499"
   },
   "notes/act/index.qmd": {
-    "index.html": "31c45c12"
+    "index.html": "40d9414e"
   },
   "notes/index.qmd": {
-    "index.html": "7415185f"
+    "index.html": "652987fc"
   },
   "index.qmd": {
-    "index.html": "e088a72a"
+    "index.html": "1cfb9670"
   }
 }

@@ -1,5 +1,3 @@
-# notes/ 아래 모든 문서에 적용되는 기본값
+# notes/ 아래 모든 노트에 적용
 toc: true
-toc-depth: 3
-title-block-banner: false
-code-fold: true
+toc-title: "목차"

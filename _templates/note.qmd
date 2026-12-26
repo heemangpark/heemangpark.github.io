@@ -1,0 +1,19 @@
+---
+title: "약칭"                 # 사이드바·목록에 보이는 짧은 이름 (예: RTC)
+subtitle: "논문 원제목"
+venue: "Venue Year"
+order: ORDER              # 올린 순서 (new.sh가 자동으로 채움)
+categories: [action-chunking]
+draft: true          # 공개할 때 삭제
+---
+
+[Venue Year · [arXiv](https://arxiv.org/abs/XXXX.XXXXX)]{.paper-link}
+
+## Brief Summary
+
+<!-- 문제 → 기존 방법의 한계 → 제안 → 핵심 근거(§ / Fig / Table) -->
+
+## Thoughts
+
+1. **질문 한 줄** 배경과 내용
+   1. 지금까지의 추정 또는 답

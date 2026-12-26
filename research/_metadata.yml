@@ -1,0 +1,6 @@
+# research/ 아래 모든 글에 적용
+toc: true
+toc-title: "목차"
+code-fold: true
+execute:
+  freeze: auto

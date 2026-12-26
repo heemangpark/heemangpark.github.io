@@ -1,0 +1,22 @@
+---
+title: "RTC"
+subtitle: "Real-Time Execution of Action Chunking Flow Policies"
+venue: "NeurIPS 2025"
+order: 7
+categories: [action-chunking, real-time, VLA]
+---
+
+[NeurIPS 2025 · [arXiv](https://arxiv.org/abs/2506.07339)]{.paper-link}
+
+## Brief Summary
+
+로봇이 추론 중에도 주변 세상은 물리법칙에 의해 계속 변화하기 때문에 인풋과 아웃풋 사이의 지연은 성능에 큰 영향을 준다. 청크를 사용한 방법들이 이미 많은 태스크에서 SOTA를 달성했지만 여전히 latency 이슈가 존재한다. 청크는 본질적으로 외부 자극에 대한 시스템의 반응성을 희생하고, 청크 사이 전환점에서 불연속성을 낳는다. 또한 나이브한 스무딩(ACT 등)은 유효한 액션을 보장하지 못하며 성능을 더 떨어뜨리기도 한다.
+
+RTC는 비동기적 액션 청킹을 인페인팅 문제로 접근한다. 비동기 추론에서 현재 실행 중인 청크 뒤에 새로 청크가 만들어지는 딜레이 동안은 당장 새 청크가 준비되지 않았으므로, 현재 청크를 이어서 사용한다. 이때 새로 만든 청크는 이전의 청크보다 더 최근의 관측을 토대로 만들어지기 때문에 두 청크를 naive하게 이어붙이면 사이에서 불연속이 발생한다. RTC는 이를 해결하기 위해 새로 만드는 청크가 이전 청크의 액션과 이어질 수 있게 guidance weight를 1로 주고, 이후 두 청크가 겹치는 구간에는 점진적으로 감소하는 gw를 주다가 이전 청크가 끝나고 완전히 새로운 청크만이 관여하는 호라이즌부터는 gw를 0으로 준다. RTC는 이러한 알고리즘을 inpainting으로 설명한다.
+
+Flow-based VLA의 vector field term에 guidance term을 더하고, W를 소프트하게 설계해 초반 액션들은 이전 청크의 액션과 이어지면서, 이후의 액션들에는 점진적으로 마스킹을 줄인다.
+
+## Thoughts
+
+1. 3.2에서 이전 청크의 d 액션들로만 inpainting하면 특히 d가 작을 때 가이던스 시그널이 약하고, 이에 따라 새로운 청크에서 불연속성이 여전히 남을 수 있는데, RTC는 d뿐만 아니라 청크끼리 겹치는 H-s만큼의 액션까지 inpainting(=soft masking)해서 청크 간의 연속성을 보존한다. 반대로 soft masking 때문에 발생하는 손해는 없을까? 새로 생성하는 청크의 꽤 많은 부분($(H-s)/H$)이 inpainting으로 인해 이전 청크 쪽으로 당겨지기 때문에? **FASTER에서 RTC를 따를 때의 반응성 손실에 대해 다룬다.**
+2. Why inpainting? What makes inpainting so special in this paper? Why not some other approach? 결국 RTC에서 inpainting의 핵심은 새로 생성하는 청크의 액션들이 이전 청크와 이어지면서 뒷부분은 자연스럽게 inpainting 시킨다는 점인데, 유사한 기능을 할 수 있는 다른 아키텍처나 수학적 모델링 중에 더 좋은 게 있을까?

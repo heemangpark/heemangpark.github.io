@@ -1,34 +1,19 @@
 [
   {
-    "listing": "/index.html",
-    "items": [
-      "/notes/act/index.html",
-      "/ideas/emergency-policy/index.html",
-      "/experiments/exp-001-sample/index.html"
-    ]
-  },
-  {
-    "listing": "/ideas/index.html",
-    "items": [
-      "/ideas/emergency-policy/index.html"
-    ]
-  },
-  {
-    "listing": "/experiments/index.html",
-    "items": [
-      "/experiments/exp-001-sample/index.html"
-    ]
-  },
-  {
-    "listing": "/maps/index.html",
-    "items": [
-      "/maps/action-chunking.html"
-    ]
-  },
-  {
     "listing": "/notes/index.html",
     "items": [
-      "/notes/act/index.html"
+      "/notes/act/index.html",
+      "/notes/diffusion-policy/index.html",
+      "/notes/why-ac/index.html",
+      "/notes/ac-and-edc/index.html",
+      "/notes/bid/index.html",
+      "/notes/vla-reactive/index.html",
+      "/notes/rtc/index.html",
+      "/notes/faster/index.html"
     ]
+  },
+  {
+    "listing": "/research/index.html",
+    "items": []
   }
 ]

@@ -1,0 +1,66 @@
+---
+title: "Why AC"
+subtitle: "Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?"
+venue: "CoRL 2026"
+order: 3
+categories: [action-chunking, imitation-learning]
+---
+
+[CoRL 2026 · [arXiv](https://arxiv.org/abs/2608.02547)]{.paper-link}
+
+## Brief Summary
+
+1. 액션 청킹의 성능에 대한 기존 가설 3가지(temporal consistency, horizon reduction, representation learning)로는 청킹의 성공 원인을 명확하게 설명하지 못한다고 주장한다. (Sec 4) 그러나 50–60Hz 고주파 영역에서 delayed policy가 청크의 성능을 재현하지 못했고 저자들도 해당 영역에서는 temporal consistency가 중요하다고 인정한다. (Sec 8)
+2. 청킹의 장점 중 (1) 비-마코비안 표현력과 (2) 컴파운딩 에러 감소는 delayed policy로도 누릴 수 있다고 주장한다.
+3. (3) implicit ensembling: 청크 policy는 학습 중 하나의 액션을 여러 시점의 관측과 각각 짝지어 학습한다. 이는 본질적으로 delay가 다른 k개의 예측들의 앙상블로 볼 수 있다고 한다. (Sec 5)
+4. 세 요인의 조합이 청킹의 성공을 거의 전부 설명한다. 단 요인별 비중은 환경마다 다르다.
+   1. Libero: (1)+(2)만으로 가능. 즉, 기본 delayed policy만으로 AC와 동등 (Fig 3)
+   2. Robomimic, 실물: (3) 추가로 필요 (Table 1, Fig 10)
+5. 청크 policy 하나를 매 스텝 무작위 delay로 실행하면(AC(n)-RDE), 청크 없이도 AC에 준하는 성능을 낸다. (Table 1, Fig 10)
+6. 독립적으로 학습한 여러 policy의 explicit ensemble은 AC를 넘어선다. (Sec 7, Table 2)
+
+## Experiments
+
+### 실험 1 (데모는 비-마코비안 행동을 보인다.)
+
+- 시연자가 Markovian이면 정보는 $o_{t-n} \to o_t \to a_t$ 경로로만 흐른다. 따라서 data processing inequality에 의해 $I(a_t;o_t) \ge I(a_t;o_{t-n})$여야 하지만, $n<18$인 모든 delay에서 $o_{t-n}$으로 예측한 오차가 $o_t$ 오차보다 낮았고 $o_{t-10}$에서 가장 낮았다.
+- 따라서 시연자가 비-마코비안 행동을 보인다고 추정할 수 있다.
+- 근거로 Libero 서랍 태스크(Fig 5–6) decision boundary(step 80)에서 시연자가 잠시 멈추는 구간에서 Markov 정책의 오차만 급증한다.
+
+### 실험 2 (‘Temporal consistency’는 비-마코비안 행동을 포착하는 데 필수가 아니다.)
+
+- temporal consistency가 없는 delayed policy만으로 비-마코비안 데모에서 AC 이상의 성공률을 보였다. 따라서 AC의 비-마코비안 표현력 이점은 delayed policy로 대체할 수 있다. temporal consistency란 청크가 연속된 action들을 결합분포에서 한 번에 생성하는 성질인데, delayed policy는 매 스텝 다른 관측으로 따로 추론하므로 이 성질이 없는데도 AC와 성능이 같았다. 따라서 비-마코비안 행동을 포착하는 데 중요한 것은 과거 관측을 쓰는 것이다.
+
+### 실험 3 (남은 AC의 장점: 표현력 학습도 AC 성공의 주요 요인이 아니다.)
+
+- $\Delta L_{val}$: 마코비안 오차 − 가장 좋은 delay의 오차. (시연자가 얼마나 비-마코비안한지)
+- $\Delta J$: AC(10) 성공률 − 마코비안 성공률.
+- 만약 더 나은 표현력 학습이 AC의 강점이라면, 데모가 비-마코비안일수록 마코비안 policy보다 AC(10)의 성공률이 유의미하게 커야 한다. 그러나 $\Delta L_{val}$, $\Delta J$ 사이에 상관관계가 거의 나타나지 않았으므로 강한 표현력 학습이라는 특징 역시 AC 성능의 주요 요인이 아니다.
+
+### 실험 4 (delayed policy와 AC는 표현력 학습의 이점에서 큰 차이가 없다.)
+
+- 순수 단일 스텝 < 청크로 학습하고 첫 action만 실행 ≈ 따로 학습한 delay 정책
+- AC의 표현력 학습이라는 이점은 단일 스텝 정책과 비교할 때만 유의미하며 delayed policy와 비교하면 거의 나타나지 않는다.
+- Robomimic 태스크에서는 delayed policy가 Markov보다는 성능이 좋았지만 AC에 미치지 못했다. 즉, delayed policy의 장점을 일반화하려면 추가 요인이 필요하다.
+
+### 실험 5 (Robomimic에서 delayed policy가 밀린 원인은 표현력 학습 갭이 아니다.)
+
+- AC(n)-TE: 청크 정책 하나에서, 과거 n개 시점에 만든 chunk들의 해당 칸을 꺼내 단순 평균한 예측.
+- Delay(n)-Ens: seed만 다르게 독립 학습한 정책 5개의 delayed 예측 평균. 실제 앙상블 베이스라인 역할.
+- 결과: TE의 오차가 단일 Delay(n), AC(n)보다 낮았고, 실제 앙상블에 근접했다.
+- delay를 잘 튜닝한 Delay(n)이 AC(n)보다 오차가 낮았다. 따라서 Robomimic에서 delayed policy가 밀린 원인은 표현력이 아니다.
+
+### 실험 6 (Table 1)
+
+- delayed policy의 한계는 청크가 학습한 여러 시간적 관계에서 $a_t \mid o_{t-d}$ 하나만 실행에 활용한다는 것이다.
+- AC(n)-RDE: 같은 policy로 매 스텝 랜덤한 i를 뽑고, $o_{t-i}$로 만든 chunk의 (i+1)번째 칸을 실행한다.
+- 그 결과 고정된 delay보다 성능이 나았고, AC 이상이고 TE보다도 높았다.
+- randomization이 중요하다고 주장한다.
+
+## Thoughts
+
+1. **About delay selection** Delay가 10을 넘으면 delayed policy 에러가 다시 오르는 이유는? 최적 delay는 어떻게 고를 수 있을지? adaptively?
+   1. 오차가 다시 오르는 이유는 따로 설명하지 않았다. 아마 과한 delay는 너무 오래된 관측을 액션에 반영하기 때문에 그렇지 않을까 추정한다. 논문은 delay 중 가장 좋은 값을 기록했다.
+   2. validation error가 가장 낮은 delay ≠ 성공률이 가장 높은 delay? validation error는 $o_{t-10}$에서 최소(Fig 2)인데, 성공률은 Tables 11–14의 Libero suite 4개 모두에서 delay 5가 가장 높다.
+2. **Reactivity** 반응성 측면에서는 delayed policy가 불리하지 않을까?
+   1. 논문의 태스크는 모두 15–20Hz 조작이고, 특수한 간섭이나 움직이는 목표가 있는 태스크는 포함되지 않는다.

@@ -1,0 +1,51 @@
+---
+title: "Diffusion Policy"
+subtitle: "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion"
+venue: "RSS 2023"
+order: 2
+categories: [action-chunking, imitation-learning]
+---
+
+[RSS 2023 · [arXiv](https://arxiv.org/abs/2303.04137)]{.paper-link}
+
+## Brief Summary
+
+Diffusion Policy는 데모 기반 policy 학습(BC)을 obs→action supervised regression으로 가볍게 풀 수 없는 이유로 robot action의 세 가지 특성을 든다: multimodal 분포, sequential correlation, 높은 정밀도 요구. 선행 연구는 이를 두 방향으로 풀었다. 하나는 action 표현을 바꾸는 explicit policy(GMM, categorical)이고, 다른 하나는 policy를 implicit(EBM, IBC)으로 바꾸는 것이다. 저자는 explicit 방식은 하이퍼파라미터 설정에 민감하고 mode collapse가 생기며 고정밀 행동을 표현하는 데 한계가 있다고 지적한다. 또한 implicit 방식은 정규화 상수 Z를 negative sampling으로 추정해야 해서 학습이 불안정하다고 한다.
+
+Diffusion Policy는 policy를 관측에 조건부인 DDPM으로 정의한다. 주장하는 세 가지 성질:
+
+1. score를 학습하고 Langevin sampling을 하기 때문에 multimodal 분포를 표현할 수 있다.
+2. 고차원 출력으로 확장되므로 액션 시퀀스를 한꺼번에 예측할 수 있다.
+3. score는 정규화 상수 Z와 무관하므로 negative sampling 없이 안정적으로 학습된다.
+
+그리고 Diffusion Policy를 실제 로봇에 적용하기 위해 세 가지 설계를 더한다:
+
+1. Receding horizon: 과거의 관측을 보고 앞으로의 액션들을 예측하고, 그중 일부만 실행한 뒤 다시 계획한다. 시간적 일관성과 반응성의 균형을 위해서.
+2. Observation conditioning: 관측을 생성 대상이 아니라 조건으로만 취급해 vision encoder를 denoising 횟수와 무관하게 한 번만 계산해도 된다.
+3. Time-series 디퓨전 트랜스포머: CNN의 over-smoothing을 줄일 수 있다고 추정한다. 그러나 visual 및 실물 작업에는 CNN이 더 나았다. 트랜스포머의 효과는 state 기반, 고주파 작업에 한정된다.
+
+검증 벤치마크: Robomimic, Push-T, Multimodal Block Pushing, Franka Kitchen.
+비교 모델: LSTM-GMM, IBC, BET.
+
+## Thoughts
+
+1. Diffusion Policy는 과거의 관측에서 액션 시퀀스를 생성하는데, history-conditioned policy의 ‘causal confusion’ 이슈가 나타나지 않는지?
+2. Receding horizon을 적용하면 특별히 움직임 jerk는 없는지?
+
+## ACT와 비교
+
+ACT는 IL 기반의 로봇 제어를 시도한다. 세부적으로 데모를 수집할 수 있는 저가 teleop 시스템, action chunk, ensembling을 제안했다. Diffusion Policy는 로봇 action의 multimodality, temporal correlation, 고정밀 요구 문제를 다룬다. Policy를 관측에 조건부인 DDPM으로 구성해(실제 구현은 DDIM) 네트워크가 예측한 noise로 실제 action을 생성한다. 추가로 receding horizon 방식을 제안하고 CNN 및 transformer 기반 아키텍처 두 종류를 비교했다.
+
+### In Common
+
+로봇 sequential action을 생성한다.
+
+### Differences in perspective
+
+- ACT는 sequence 예측의 장점과 동기를 IL 이론 관점, 즉 IL의 compounding error 해결과 데모 데이터의 non-Markovian 멈춤 해결에서 찾는다. 또한 청크를 생성하는 아키텍처로 트랜스포머 계열(CVAE)을 사용했다.
+- Diffusion Policy는 multimodal action 분포를 극복할 수 있다는 "diffusion스러운" 관점에서 해석했다. 또한 액션 시퀀스를 생성하는 아키텍처로 DDPM을 사용했다.
+
+### Differences in execution
+
+- ACT는 매 스텝 chunk를 생성하고, 중첩된 여러 시점의 chunk들을 ensemble한다.
+- Diffusion Policy는 과거 $T_o$ step의 관측을 보고 다음 $T_p$ step의 액션 시퀀스를 생성하고, 그중 일부 $T_a$ step만 실행한다.

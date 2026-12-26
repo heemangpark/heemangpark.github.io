@@ -1,0 +1,32 @@
+---
+title: "AC & EDC"
+subtitle: "Action Chunking and Exploratory Data Collection Yield Exponential Improvements in Behavior Cloning for Continuous Control"
+venue: "ICLR 2026"
+order: 4
+categories: [action-chunking, imitation-learning]
+---
+
+[ICLR 2026 · [arXiv](https://arxiv.org/abs/2507.09061)]{.paper-link}
+
+## Brief Summary
+
+데모 데이터를 통한 로봇 학습과 연속적인 제어에 중요한 요소 2개: action-chunking, exploratory augmentation을 이론적으로 분석한다. 최근의 연구들은 IL이 연속적인 세팅에서 호라이즌을 따라 오차가 지수적으로 불어나는 compounding error를 겪는다고 하지만 chunking, exploratory data collection이 컴파운딩 에러를 방지할 수 있다고 한다.
+
+- AC: stable open-loop dynamics
+- Noise injection: unstable, smooth open-loop dynamics
+
+최근의 제어 분야에서 IL 성능은 다음 3가지 요인들이 겹치면서 가능했다고 본다: (1) 액션 청크, (2) 모방하고자 하는 데모를 신중하게 수집, (3) 생성형 모델의 도입.
+
+AC의 효과에 대한 기존 가설은 주로 partial observability를 내세운다. 관측이 불완전하면 현재 관측만으로는 Markovian하지 않은 상황이 생기는데, AC가 과거 맥락을 반영하는 역할을 해서 이를 보완한다는 설명이다. 그러나 이 설명만으로는 부족하다. 관측이 완전한 fully-observable, state-based control에서도 AC는 뚜렷한 성능 향상을 보이기 때문이다(Figure 5). 또한 기존 active 데이터 수집은 반복적으로 expert의 교정을 받는 방식 위주였기 때문에 exploratory한 데이터 수집의 장점에 대해 제대로 살펴보지 않았다.
+
+본 논문은 연속적인 환경에서 IL이 dynamics 및 demo가 유리한 상황임에도 이산적인 환경에서보다 성능이 떨어지고, 컴파운딩 에러가 호라이즌에 따라 지수적으로 증가한다는 발견에서 출발해서 policy parameterization 및 데이터 수집 방식의 변화로 해당 부분을 개선할 수 있다고 한다.
+
+- 액션 청킹이 open-loop가 안정적인 시스템에서 학습된 정책에 제어 이론적 안정성을 부여해 불안정한 closed-loop 상호작용에서 생길 수 있는 컴파운딩 에러를 줄인다고 주장한다.
+- 다양한 이전의 연구들은 expert 정책을 반복적으로 조회해 expert 정책이 에러에서 어떻게 회복하는지를 배우고자 했다면, 이 연구는 고정된 스케일의 노이즈를 전문가의 행동에 넣어서 그러한 효과를 얻고자 한다.
+- 기존의 커버리지(expert 데이터로 학습할 때 최대가 되는)가 연속적인 환경에서 BC의 컴파운딩 에러를 줄이는 데 충분치 않다고 한다. 즉, 기존 커버리지 개념으로는 expert 데이터가 이미 최선임에도 컴파운딩 에러를 막지 못한다. 노이즈 주입을 통한 새롭고 더 강한 커버리지의 개념으로 연속적인 state 공간에서 충분하며, 탐험적 데이터의 이점을 적극 활용해 이론적 bound가 더 빡빡하다.
+- 더 강한 커버리지를 요구하나, 제어 이론에서의 persistent excitation(모든 상태 방향으로 고르게 흔들어 주는 노이즈)는 필요하지 않다고 한다.
+
+## Thoughts
+
+- Figure 2에서 stable dynamics f에서 학습된 policy의 잦은 피드백이 오히려 지수적 컴파운딩 에러를 일으킨다는 관찰은 흥미롭다. Open-loop이 안정된 시스템에서, 한 번에 실행하는 길이가 충분히 긴 AC가 낫다는 주장?
+- 엔드이펙터 제어가 포지션 컨트롤과 시스템 state 사이의 closed-loop를 안정적이게(두 궤적 사이의 차이가 시간에 따라 줄어들게) 만들기 때문에 엔드이펙터가 AC의 장점을 활성화한다. (조인트 제어, 토크 제어와 반대로) 앞으로 데모를 수집하거나 IL 기반으로 policy를 학습할 때 액션을 어떻게 정의할지에 대해 생각해 볼 포인트.

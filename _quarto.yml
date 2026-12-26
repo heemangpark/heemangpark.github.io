@@ -1,55 +1,66 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/
 
 website:
   title: "Heemang Park"
-  search: true
-  page-navigation: true
+  description: "Research Engineer · Robot Learning"
+  site-url: https://heemangpark.github.io
+  repo-url: https://github.com/heemangpark/heemangpark.github.io
   open-graph: true
-
-  navbar:
-    left:
-      - text: Notes
-        menu:
-          - text: Paper Notes
-            href: notes/index.qmd
-          - text: Reading Maps
-            href: maps/index.qmd
-      - text: Research
-        menu:
-          - text: Questions
-            href: questions.qmd
-          - text: Ideas
-            href: ideas/index.qmd
-          - text: Experiments
-            href: experiments/index.qmd
-    right:
-      - text: About
-        href: about.qmd
+  sidebar:
+    style: docked
+    search: false
+    title: "Heemang Park"
+    collapse-level: 1
+    # 글 목록은 직접 적는다. 목록에 있는 페이지에만 사이드바가 뜨므로 새 글은 반드시 추가.
+    # scripts/new.sh 가 >>> 표시 줄 아래에 자동으로 한 줄 넣는다.
+    contents:
+      - text: Home
+        href: index.qmd
+      - section: Reading Notes
+        href: notes/index.qmd
+        contents:
+          - notes/act/index.qmd
+          - notes/diffusion-policy/index.qmd
+          - notes/why-ac/index.qmd
+          - notes/ac-and-edc/index.qmd
+          - notes/bid/index.qmd
+          - notes/vla-reactive/index.qmd
+          - notes/rtc/index.qmd
+          - notes/faster/index.qmd
+          # <<< notes
+      - text: Research   # <<< research
+        href: research/index.qmd
+    tools:
       - icon: github
         href: https://github.com/heemangpark
+        aria-label: GitHub
       - icon: linkedin
-        href: https://www.linkedin.com/in/heemang
+        href: https://www.linkedin.com/in/LINKEDIN_ID   # TODO
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:parkhm0826@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "Aim higher, dive deeper."
+    right: "© 2026 Heemang Park"
 
 format:
   html:
-    theme:
-      light: [cosmo, styles.scss]
-      dark: [darkly, styles.scss]
+    theme: [default, styles/theme.scss]
+    include-in-header: styles/fonts.html
     lang: ko
-    toc: true
-    toc-depth: 3
-    number-sections: false
+    toc: false
     code-copy: true
-    code-overflow: wrap
     html-math-method: katex
-    citations-hover: true
-    footnotes-hover: true
-    reference-location: margin
     link-external-newwindow: true
 
-bibliography: references.bib
+language:
+  title-block-published: "게시"
+  title-block-modified: "수정"
 
 execute:
   freeze: auto
