@@ -1,303 +1,348 @@
 [
   {
-    "objectID": "experiments/index.html",
-    "href": "experiments/index.html",
-    "title": "Experiments",
-    "section": "",
-    "text": "새 실험: scripts/new.sh exp &lt;slug&gt; (템플릿: _templates/experiment.qmd)\n\n\n\n\n\n\n\n\n   \n    \n    \n      정렬\n      디폴트\n      \n        날짜 - 날짜(오름차순)\n      \n      \n        날짜 - 날짜(내림차순)\n      \n      \n        제목\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n날짜\n\n\n\n제목\n\n\n\n결과 요약\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 12. 18.\n\n\nEXP-001: 샘플 실험\n\n\n샘플 — 템플릿 구조 확인용\n\n\nreal-time\n\n\n\n\n\n\n일치 없음"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Research Notes",
+    "title": "Heemang Park",
     "section": "",
-    "text": "날짜\n\n\n\n제목\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 11. 1.\n\n\nACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\naction-chunking, imitation-learning\n\n\n\n\n\n\n일치 없음\n\n전체 보기 →"
+    "text": "Research Engineer · Robot Learning\n\nGitHub LinkedIn Email CV",
+    "crumbs": [
+      "Home"
+    ]
   },
   {
-    "objectID": "index.html#최근-논문-노트",
-    "href": "index.html#최근-논문-노트",
-    "title": "Research Notes",
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Heemang Park",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nMulti-agent System\nApplicable AI for robotics\nReal-time · asynchronous VLA",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#experience-education",
+    "href": "index.html#experience-education",
+    "title": "Heemang Park",
+    "section": "Experience & Education",
+    "text": "Experience & Education\n\nCLOBOT 2024.03 – 현재\n전문연구요원\n\n\nKAIST 2022.03 – 2024.02\nM.S. in Industrial & Systems Engineering\n\n\nKorea University 2018.03 – 2022.02\nB.S. in Industrial and Management Engineering",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "Heemang Park",
+    "section": "Publications",
+    "text": "Publications\n\nNLNS-MASPF for solving Multi-Agent scheduling and Path-Finding IROS 2024\nHeemang Park, Kyuree Ahn, Jinkyoo Park\n\n\nLearning to schedule in multi-agent pathfinding IROS 2023\nKyuree Ahn, Heemang Park, Jinkyoo Park",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "notes/why-ac/index.html",
+    "href": "notes/why-ac/index.html",
+    "title": "Why AC",
     "section": "",
-    "text": "날짜\n\n\n\n제목\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 11. 1.\n\n\nACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\naction-chunking, imitation-learning\n\n\n\n\n\n\n일치 없음\n\n전체 보기 →"
+    "text": "CoRL 2026 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "Why AC"
+    ]
   },
   {
-    "objectID": "index.html#최근-아이디어",
-    "href": "index.html#최근-아이디어",
-    "title": "Research Notes",
-    "section": "최근 아이디어",
-    "text": "최근 아이디어\n\n\n\n\n\n\n날짜\n\n\n\n제목\n\n\n\n\n\n\n\n\n2026. 12. 18.\n\n\nEmergency Policy (가칭)\n\n\n\n\n\n\n일치 없음"
+    "objectID": "notes/why-ac/index.html#brief-summary",
+    "href": "notes/why-ac/index.html#brief-summary",
+    "title": "Why AC",
+    "section": "Brief Summary",
+    "text": "Brief Summary\n\n액션 청킹의 성능에 대한 기존 가설 3가지(temporal consistency, horizon reduction, representation learning)로는 청킹의 성공 원인을 명확하게 설명하지 못한다고 주장한다. (Sec 4) 그러나 50–60Hz 고주파 영역에서 delayed policy가 청크의 성능을 재현하지 못했고 저자들도 해당 영역에서는 temporal consistency가 중요하다고 인정한다. (Sec 8)\n청킹의 장점 중 (1) 비-마코비안 표현력과 (2) 컴파운딩 에러 감소는 delayed policy로도 누릴 수 있다고 주장한다.\n\nimplicit ensembling: 청크 policy는 학습 중 하나의 액션을 여러 시점의 관측과 각각 짝지어 학습한다. 이는 본질적으로 delay가 다른 k개의 예측들의 앙상블로 볼 수 있다고 한다. (Sec 5)\n\n세 요인의 조합이 청킹의 성공을 거의 전부 설명한다. 단 요인별 비중은 환경마다 다르다.\n\nLibero: (1)+(2)만으로 가능. 즉, 기본 delayed policy만으로 AC와 동등 (Fig 3)\nRobomimic, 실물: (3) 추가로 필요 (Table 1, Fig 10)\n\n청크 policy 하나를 매 스텝 무작위 delay로 실행하면(AC(n)-RDE), 청크 없이도 AC에 준하는 성능을 낸다. (Table 1, Fig 10)\n독립적으로 학습한 여러 policy의 explicit ensemble은 AC를 넘어선다. (Sec 7, Table 2)",
+    "crumbs": [
+      "Reading Notes",
+      "Why AC"
+    ]
   },
   {
-    "objectID": "index.html#최근-실험",
-    "href": "index.html#최근-실험",
-    "title": "Research Notes",
-    "section": "최근 실험",
-    "text": "최근 실험\n\n\n\n\n\n\n날짜\n\n\n\n제목\n\n\n\n\n\n\n\n\n2026. 12. 18.\n\n\nEXP-001: 샘플 실험\n\n\n\n\n\n\n일치 없음"
+    "objectID": "notes/why-ac/index.html#experiments",
+    "href": "notes/why-ac/index.html#experiments",
+    "title": "Why AC",
+    "section": "Experiments",
+    "text": "Experiments\n\n실험 1 (데모는 비-마코비안 행동을 보인다.)\n\n시연자가 Markovian이면 정보는 o_{t-n} \\to o_t \\to a_t 경로로만 흐른다. 따라서 data processing inequality에 의해 I(a_t;o_t) \\ge I(a_t;o_{t-n})여야 하지만, n&lt;18인 모든 delay에서 o_{t-n}으로 예측한 오차가 o_t 오차보다 낮았고 o_{t-10}에서 가장 낮았다.\n따라서 시연자가 비-마코비안 행동을 보인다고 추정할 수 있다.\n근거로 Libero 서랍 태스크(Fig 5–6) decision boundary(step 80)에서 시연자가 잠시 멈추는 구간에서 Markov 정책의 오차만 급증한다.\n\n\n\n실험 2 (‘Temporal consistency’는 비-마코비안 행동을 포착하는 데 필수가 아니다.)\n\ntemporal consistency가 없는 delayed policy만으로 비-마코비안 데모에서 AC 이상의 성공률을 보였다. 따라서 AC의 비-마코비안 표현력 이점은 delayed policy로 대체할 수 있다. temporal consistency란 청크가 연속된 action들을 결합분포에서 한 번에 생성하는 성질인데, delayed policy는 매 스텝 다른 관측으로 따로 추론하므로 이 성질이 없는데도 AC와 성능이 같았다. 따라서 비-마코비안 행동을 포착하는 데 중요한 것은 과거 관측을 쓰는 것이다.\n\n\n\n실험 3 (남은 AC의 장점: 표현력 학습도 AC 성공의 주요 요인이 아니다.)\n\n\\Delta L_{val}: 마코비안 오차 − 가장 좋은 delay의 오차. (시연자가 얼마나 비-마코비안한지)\n\\Delta J: AC(10) 성공률 − 마코비안 성공률.\n만약 더 나은 표현력 학습이 AC의 강점이라면, 데모가 비-마코비안일수록 마코비안 policy보다 AC(10)의 성공률이 유의미하게 커야 한다. 그러나 \\Delta L_{val}, \\Delta J 사이에 상관관계가 거의 나타나지 않았으므로 강한 표현력 학습이라는 특징 역시 AC 성능의 주요 요인이 아니다.\n\n\n\n실험 4 (delayed policy와 AC는 표현력 학습의 이점에서 큰 차이가 없다.)\n\n순수 단일 스텝 &lt; 청크로 학습하고 첫 action만 실행 ≈ 따로 학습한 delay 정책\nAC의 표현력 학습이라는 이점은 단일 스텝 정책과 비교할 때만 유의미하며 delayed policy와 비교하면 거의 나타나지 않는다.\nRobomimic 태스크에서는 delayed policy가 Markov보다는 성능이 좋았지만 AC에 미치지 못했다. 즉, delayed policy의 장점을 일반화하려면 추가 요인이 필요하다.\n\n\n\n실험 5 (Robomimic에서 delayed policy가 밀린 원인은 표현력 학습 갭이 아니다.)\n\nAC(n)-TE: 청크 정책 하나에서, 과거 n개 시점에 만든 chunk들의 해당 칸을 꺼내 단순 평균한 예측.\nDelay(n)-Ens: seed만 다르게 독립 학습한 정책 5개의 delayed 예측 평균. 실제 앙상블 베이스라인 역할.\n결과: TE의 오차가 단일 Delay(n), AC(n)보다 낮았고, 실제 앙상블에 근접했다.\ndelay를 잘 튜닝한 Delay(n)이 AC(n)보다 오차가 낮았다. 따라서 Robomimic에서 delayed policy가 밀린 원인은 표현력이 아니다.\n\n\n\n실험 6 (Table 1)\n\ndelayed policy의 한계는 청크가 학습한 여러 시간적 관계에서 a_t \\mid o_{t-d} 하나만 실행에 활용한다는 것이다.\nAC(n)-RDE: 같은 policy로 매 스텝 랜덤한 i를 뽑고, o_{t-i}로 만든 chunk의 (i+1)번째 칸을 실행한다.\n그 결과 고정된 delay보다 성능이 나았고, AC 이상이고 TE보다도 높았다.\nrandomization이 중요하다고 주장한다.",
+    "crumbs": [
+      "Reading Notes",
+      "Why AC"
+    ]
   },
   {
-    "objectID": "maps/action-chunking.html",
-    "href": "maps/action-chunking.html",
-    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
+    "objectID": "notes/why-ac/index.html#thoughts",
+    "href": "notes/why-ac/index.html#thoughts",
+    "title": "Why AC",
+    "section": "Thoughts",
+    "text": "Thoughts\n\nAbout delay selection Delay가 10을 넘으면 delayed policy 에러가 다시 오르는 이유는? 최적 delay는 어떻게 고를 수 있을지? adaptively?\n\n오차가 다시 오르는 이유는 따로 설명하지 않았다. 아마 과한 delay는 너무 오래된 관측을 액션에 반영하기 때문에 그렇지 않을까 추정한다. 논문은 delay 중 가장 좋은 값을 기록했다.\nvalidation error가 가장 낮은 delay ≠ 성공률이 가장 높은 delay? validation error는 o_{t-10}에서 최소(Fig 2)인데, 성공률은 Tables 11–14의 Libero suite 4개 모두에서 delay 5가 가장 높다.\n\nReactivity 반응성 측면에서는 delayed policy가 불리하지 않을까?\n\n논문의 태스크는 모두 15–20Hz 조작이고, 특수한 간섭이나 움직이는 목표가 있는 태스크는 포함되지 않는다.",
+    "crumbs": [
+      "Reading Notes",
+      "Why AC"
+    ]
+  },
+  {
+    "objectID": "notes/vla-reactive/index.html",
+    "href": "notes/vla-reactive/index.html",
+    "title": "VLA Reactive",
     "section": "",
-    "text": "이 페이지는 지도다. 세부는 각 논문 노트에, 미해결 질문은 Open Questions에 둔다."
+    "text": "CoRL 2026 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "VLA Reactive"
+    ]
   },
   {
-    "objectID": "maps/action-chunking.html#흐름",
-    "href": "maps/action-chunking.html#흐름",
-    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
-    "section": "흐름",
-    "text": "흐름\n\n\n\n\n\n\n\nflowchart LR\n  subgraph A[\"청크 예측과 그 근거\"]\n    ACT --&gt; DP[\"Diffusion Policy\"]\n    WhyAC[\"Why AC\"]\n    EDC[\"AC & EDC\"]\n  end\n  subgraph B[\"청크 간 결합 · 일관성\"]\n    BID\n    RTC\n  end\n  subgraph C[\"실시간 · 반응성\"]\n    FASTER\n    Reactive[\"VLA Reactive\"]\n  end\n  A --&gt; B --&gt; C"
+    "objectID": "notes/vla-reactive/index.html#brief-summary",
+    "href": "notes/vla-reactive/index.html#brief-summary",
+    "title": "VLA Reactive",
+    "section": "Brief Summary",
+    "text": "Brief Summary\nVLA 모델은 적은 추론 횟수로 일관된 동작을 만들기 위해 청크를 사용한다. 그러나 추론 및 실행 중 객체가 확 움직이면 예측은 낡은(상황에 맞지 않는) 예측이 된다. 실행 호라이즌 s를 짧게 하면 자주 재계획할 수 있지만, 그만큼 추론 횟수가 늘어나고 청크 사이에 불연속이 생긴다. 따라서 로봇 제어를 위해 관측의 freshness, 계산 비용, 실행의 안정성 사이 균형을 신중하게 맞춰야 한다. 최근 연구들은 액션을 더 빨리 생성하거나, 액션을 비동기적으로 실행하거나, 궤적 일관성 및 시간적 정보를 활용하는 방법을 적용한다.\n본 연구는 다음과 같은 질문을 던진다. “예측 호라이즌과 실행 호라이즌이 모델의 성능에 어떤 영향을 미치는가? 추론 스케줄링과 궤적의 연속성이 잦은 재계획이 갖는 이점에 어떻게 영향을 미치는가? 시간적 정보와 보상 기반 적응이 액션을 개선하는가?” 결론적으로 잦은 재계획만으로는 성능 개선을 보장할 수 없으며, 그 효과는 실행 파이프라인과 학습된 정책에 따라 달라진다는 것이다. 따라서 본 논문은 모델의 정책과 실행 방식을 함께 평가해야 한다고 주장한다.\n\nRQ1\n\n학습. 최적 예측 호라이즌은 DOM에서 25 step, DOMINO에서 30 step이다. 제어 주기가 각각 25 Hz, 30 Hz이므로 둘 다 1초에 해당한다.\n배포. conveyor 과제에서 두 체크포인트 모두 s에 따라 단조롭게 변하지 않고, s=10에서 가장 낮다. 5k 정책은 각 청크의 첫 몇 step에서 거의 움직이지 않기 때문에 일찍 재계획하면 거의 같은 장면을 보고 같은 느린 출발을 반복한다. 즉 재계획은 새 예측이 이전 예측과 다를 때만 도움이 된다.\n적응형 호라이즌. AAC는 고정 호라이즌보다 오히려 나쁘다. 후보 청크를 여러 개 샘플링하느라 추론이 늦어지고, entropy가 재계획이 필요한 순간과 맞지 않는 트리거라고 설명한다.\n\n\n\nRQ2\n\n스케줄링. 실행 호라이즌이 짧을수록 sync 대비 async의 이득이 커진다. sync 실행에서 로봇은 청크 중 s개 액션을 실행한 뒤 멈추고 재계획한다. 재계획이 잦을수록 대기도 잦아지고, 그동안 객체가 더 움직여 성공률이 떨어진다고 설명한다. async에서는 청크를 실행 중에 계산하므로 대기가 없다.\n연속성. async 실행에서는 새 청크가 빨리 나오는 것보다 이전 청크와 매끄럽게 이어지는 것이 더 중요하다고 주장한다. ABPolicy가 최고 성능을 냈고 RTC가 FASTER보다 latency가 약 3배 길지만 성공률은 같았기 때문이다.\n액션 주기. fast belt에서 action rate를 20 Hz에서 30 Hz로 올리면 모든 방법의 성능이 올랐다. 같은 청크가 더 빨리 끝나서 다음 관측까지 객체가 덜 움직이기 때문이라고 설명한다.\n\n\n\nRQ3\n\nMotion information. PUMA는 과거 optical flow와 물체의 미래 feature 예측을 학습에 넣는다. π0.5보다 conveyor에서는 나았고 rolling can에서는 나빴다. 다만 async로 실행할 때만 모든 s에서 60–70%다. 즉 물체가 어디로 갈지 알아도 새 청크를 제때 실행하지 못하면 소용없다.\nLatent steering. DSRL은 VLA를 고정한 채 입력 noise를 RL로 골라 행동을 유도한다. 겨냥한 실패 조건은 고쳐졌다. 다만 효과는 체크포인트에 따라 달랐고, noise가 크면 사라졌다.\nScope of steering. 9개 조건 전체로 넓히면 효과는 국소적이었다. 1k 체크포인트는 DSRL로 64–69%까지 올랐지만, 학습 없이 s=5로만 바꿔도 71%다. 실행 방식을 바꾸는 것이 학습만큼 중요하다.",
+    "crumbs": [
+      "Reading Notes",
+      "VLA Reactive"
+    ]
   },
   {
-    "objectID": "maps/action-chunking.html#축별-정리",
-    "href": "maps/action-chunking.html#축별-정리",
-    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
-    "section": "축별 정리",
-    "text": "축별 정리\n\n\n\n논문\n청크 생성\n청크 결합 / 실행\n다루지 않은 것\n노트\n\n\n\n\nACT\n\n\n\n→\n\n\nDiffusion Policy"
+    "objectID": "notes/vla-reactive/index.html#thoughts",
+    "href": "notes/vla-reactive/index.html#thoughts",
+    "title": "VLA Reactive",
+    "section": "Thoughts",
+    "text": "Thoughts\n\nRQ1에서 5k 체크포인트가 “청크 앞부분이 정체된 정책”이라는 근거는 무엇인가? 논문에는 정량적인 측정이 없다. 체크포인트별로 청크 index에 따른 action 변위를 측정해야 그렇게 주장할 수 있지 않나?\nRQ2에서 연속성이 중요하다는 주장은 방법 간 성능 비교에 기대는데, 그 격차가 온전히 연속성의 보존 덕분인지 알 수 없다. 예를 들어 동일한 가중치와 같은 실행 호라이즌으로 RTC guidance만 켜고 끄는 ablation을 해볼 수 있다.\nRQ2 액션 주기: 데모는 20 Hz로 기록됐기 때문에 액션이 30 Hz로 실행되면 로봇은 실물 세계에서 1.5배 빨리 움직인다. 성능 향상이 관측이 fresh해서인지 로봇이 실제로 빨라져서인지 이 실험만으로는 구분할 수 없다고 생각한다.",
+    "crumbs": [
+      "Reading Notes",
+      "VLA Reactive"
+    ]
   },
   {
-    "objectID": "maps/action-chunking.html#이-지도에서-보이는-빈틈",
-    "href": "maps/action-chunking.html#이-지도에서-보이는-빈틈",
-    "title": "Action Chunking: 청크 예측에서 실시간 실행까지",
-    "section": "이 지도에서 보이는 빈틈",
-    "text": "이 지도에서 보이는 빈틈"
-  },
-  {
-    "objectID": "questions.html",
-    "href": "questions.html",
-    "title": "Questions",
+    "objectID": "notes/bid/index.html",
+    "href": "notes/bid/index.html",
+    "title": "BID",
     "section": "",
-    "text": "🟢 Open 🟡 Exploring ⚪ Answered\n🟢 최적 chunk 길이·실행 길이는 태스크에 따라 어떻게 정해야 하는가\n🟢 Temporal ensembling의 평균화가 multimodal action에서 mode averaging을 일으키는가\n🟡 새로운 돌발 사건에 main policy의 추론 주기와 무관하게 즉시 반응할 수 있는가"
+    "text": "ICLR 2025 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "BID"
+    ]
+  },
+  {
+    "objectID": "notes/bid/index.html#brief-summary",
+    "href": "notes/bid/index.html#brief-summary",
+    "title": "BID",
+    "section": "Brief Summary",
+    "text": "Brief Summary\n액션 시퀀스(청크)를 예측하고 실행하는 접근은 데모 데이터로 로봇을 학습(IL)하는 연구에 널리 쓰이고 있다. 그러나 어떤 연구는 청크가 성능 향상에 매우 중요하다고 하고, 어떤 연구는 오히려 성능이 감소했다고 하는 등 policy에 청크가 미치는 영향은 논란의 여지가 있다. 본 연구는 먼저 청크가 학습자와 시연자 간의 차이에 어떤 영향을 미치는지 살펴본다. 청크가 학습하는 입장에서 데모 안의 시간적 의존성을 배우는 데는 도움이 되지만, 예측하지 못한 상태에 대한 반응성은 떨어뜨린다고 한다.\n이런 트레이드오프를 해결하기 위해 Bidirectional Decoding(BID)를 제안한다. 매 스텝 BID는 여러 예측 후보를 샘플링해 이전 스텝에서 선택한 청크와 가까우면서, 이러한 선택으로 인해 발생할 수 있는 suboptimality를 해결하기 위해 강한 정책과는 가까우며 약한 정책과는 먼 최적 청크를 찾는다. 이를 통해 정책의 일관성과 반응성을 유도한다.",
+    "crumbs": [
+      "Reading Notes",
+      "BID"
+    ]
+  },
+  {
+    "objectID": "notes/bid/index.html#thoughts",
+    "href": "notes/bid/index.html#thoughts",
+    "title": "BID",
+    "section": "Thoughts",
+    "text": "Thoughts\n\n본 논문에서 청크의 효용을 분석하기 위해 \\pi_{h+d}와 \\pi_h를 비교하는데, 두 정책은 각각 ‘더 과거’의 관측을 보고 긴 액션을 예측하는지 vs ‘더 최근’의 관측을 보고 짧은 액션을 예측하는지로 볼 수 있다. 다시 말해 해당 분석은 정책이 예측하는 액션의 길이뿐 아니라 액션을 생성하기 위해 습득한 관측의 시점에도 차이가 있는데, 온전히 ‘청크’에 대한 분석이라고 볼 수 있나? 온전히 청크만의 역할을 분석하기 위해서는 정책이 얻는 정보(관측 시점)는 고정하고, 예측하는 액션(청크 길이)만 차이를 둬야 하지 않나?\n\n\nWhy AC 논문에서 실험한 내용 (20 스텝 예측 + 매 스텝 1개 실행 vs 1 스텝 예측 + 매 스텝 1개 실행)\n\n\nExpected Observation Advantage를 설명할 때 관측을 더 많이 보는 게 오히려 손해, 즉 알파가 음수인 경우도 있는가? 있다면 어떤 조건에서?\n\n\n학습 중에는 추가 관측과 액션의 상관관계가 있었으나 추론 중에는 깨질 때?\n\n\n일관성과 반응성 사이 최적 청크를 선택하기 위해 \\mathcal{L}_B+\\mathcal{L}_A를 최소로 하는 액션을 매 스텝 선택하는데, 두 로스의 합을 최소로 하는 액션을 선택하는 이유는? 곱인 경우는 어떻게 될까?\n\n\n곱은 부호를 바꿀 수 있기 때문에 안될 거 같고, log의 합은 가능할 수 있다.\n\n\n추론 단계에서 BID는 매 step 강한 정책과 약한 정책에서 각각 N개의 chunk를 샘플링한다. 강한 정책은 학습이 끝난 체크포인트로 정할 수 있지만, 약한 정책의 “초반부 underfit한 체크포인트”라는 기준이 모호하지 않나? 강한 정책보다 크게 못한 정책과 조금만 못한 정책 중 어느 쪽이 나은가? 약한 정책은 얼마나 약해야 하고 또 어느 방향으로 틀려야 하는가?\n항상 \\mathcal{L}_B와 \\mathcal{L}_A의 합을 고정된 1:1 가중치로 최소화하는 청크를 greedy하게 고르는 것이 에피소드 전체 관점에서도 최적이라고 보장할 수 있는가? 구간에 따라 일관성이나 반응성에 비중을 두도록 선택 기준을 바꿀 수도 있지 않을까?",
+    "crumbs": [
+      "Reading Notes",
+      "BID"
+    ]
+  },
+  {
+    "objectID": "notes/ac-and-edc/index.html",
+    "href": "notes/ac-and-edc/index.html",
+    "title": "AC & EDC",
+    "section": "",
+    "text": "ICLR 2026 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "AC & EDC"
+    ]
+  },
+  {
+    "objectID": "notes/ac-and-edc/index.html#brief-summary",
+    "href": "notes/ac-and-edc/index.html#brief-summary",
+    "title": "AC & EDC",
+    "section": "Brief Summary",
+    "text": "Brief Summary\n데모 데이터를 통한 로봇 학습과 연속적인 제어에 중요한 요소 2개: action-chunking, exploratory augmentation을 이론적으로 분석한다. 최근의 연구들은 IL이 연속적인 세팅에서 호라이즌을 따라 오차가 지수적으로 불어나는 compounding error를 겪는다고 하지만 chunking, exploratory data collection이 컴파운딩 에러를 방지할 수 있다고 한다.\n\nAC: stable open-loop dynamics\nNoise injection: unstable, smooth open-loop dynamics\n\n최근의 제어 분야에서 IL 성능은 다음 3가지 요인들이 겹치면서 가능했다고 본다: (1) 액션 청크, (2) 모방하고자 하는 데모를 신중하게 수집, (3) 생성형 모델의 도입.\nAC의 효과에 대한 기존 가설은 주로 partial observability를 내세운다. 관측이 불완전하면 현재 관측만으로는 Markovian하지 않은 상황이 생기는데, AC가 과거 맥락을 반영하는 역할을 해서 이를 보완한다는 설명이다. 그러나 이 설명만으로는 부족하다. 관측이 완전한 fully-observable, state-based control에서도 AC는 뚜렷한 성능 향상을 보이기 때문이다(Figure 5). 또한 기존 active 데이터 수집은 반복적으로 expert의 교정을 받는 방식 위주였기 때문에 exploratory한 데이터 수집의 장점에 대해 제대로 살펴보지 않았다.\n본 논문은 연속적인 환경에서 IL이 dynamics 및 demo가 유리한 상황임에도 이산적인 환경에서보다 성능이 떨어지고, 컴파운딩 에러가 호라이즌에 따라 지수적으로 증가한다는 발견에서 출발해서 policy parameterization 및 데이터 수집 방식의 변화로 해당 부분을 개선할 수 있다고 한다.\n\n액션 청킹이 open-loop가 안정적인 시스템에서 학습된 정책에 제어 이론적 안정성을 부여해 불안정한 closed-loop 상호작용에서 생길 수 있는 컴파운딩 에러를 줄인다고 주장한다.\n다양한 이전의 연구들은 expert 정책을 반복적으로 조회해 expert 정책이 에러에서 어떻게 회복하는지를 배우고자 했다면, 이 연구는 고정된 스케일의 노이즈를 전문가의 행동에 넣어서 그러한 효과를 얻고자 한다.\n기존의 커버리지(expert 데이터로 학습할 때 최대가 되는)가 연속적인 환경에서 BC의 컴파운딩 에러를 줄이는 데 충분치 않다고 한다. 즉, 기존 커버리지 개념으로는 expert 데이터가 이미 최선임에도 컴파운딩 에러를 막지 못한다. 노이즈 주입을 통한 새롭고 더 강한 커버리지의 개념으로 연속적인 state 공간에서 충분하며, 탐험적 데이터의 이점을 적극 활용해 이론적 bound가 더 빡빡하다.\n더 강한 커버리지를 요구하나, 제어 이론에서의 persistent excitation(모든 상태 방향으로 고르게 흔들어 주는 노이즈)는 필요하지 않다고 한다.",
+    "crumbs": [
+      "Reading Notes",
+      "AC & EDC"
+    ]
+  },
+  {
+    "objectID": "notes/ac-and-edc/index.html#thoughts",
+    "href": "notes/ac-and-edc/index.html#thoughts",
+    "title": "AC & EDC",
+    "section": "Thoughts",
+    "text": "Thoughts\n\nFigure 2에서 stable dynamics f에서 학습된 policy의 잦은 피드백이 오히려 지수적 컴파운딩 에러를 일으킨다는 관찰은 흥미롭다. Open-loop이 안정된 시스템에서, 한 번에 실행하는 길이가 충분히 긴 AC가 낫다는 주장?\n엔드이펙터 제어가 포지션 컨트롤과 시스템 state 사이의 closed-loop를 안정적이게(두 궤적 사이의 차이가 시간에 따라 줄어들게) 만들기 때문에 엔드이펙터가 AC의 장점을 활성화한다. (조인트 제어, 토크 제어와 반대로) 앞으로 데모를 수집하거나 IL 기반으로 policy를 학습할 때 액션을 어떻게 정의할지에 대해 생각해 볼 포인트.",
+    "crumbs": [
+      "Reading Notes",
+      "AC & EDC"
+    ]
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "아직 게시한 글이 없습니다.\n\n\n일치 없음",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "notes/faster/index.html",
+    "href": "notes/faster/index.html",
+    "title": "FASTER",
+    "section": "",
+    "text": "NeurIPS 2026 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "FASTER"
+    ]
+  },
+  {
+    "objectID": "notes/faster/index.html#brief-summary",
+    "href": "notes/faster/index.html#brief-summary",
+    "title": "FASTER",
+    "section": "Brief Summary",
+    "text": "Brief Summary\n기존의 실시간 실행 방법들은 ‘stop and wait’ 이슈를 해결하기 위해 비동기 파이프라인을 제안한다. 비동기 방식에서 로봇은 현재 청크를 전부 소모하기 전에 다음 추론을 시작하여 청크 사이의 공백을 메우고 동작의 연속성을 강화한다. 그러나 이러한 방법들은 ‘반응성’을 간과한다(RTC와 같은 방법의 한계를 지적).\n본 논문은 갑작스러운 외부 사건이 유니폼 분포를 따를 때 sync, async 방식 각각을 분석해 reaction time이 주로 추론 지연 시간에 큰 영향을 받는 것을 밝힌다. 이어서 시스템 반응성의 핵심은 처음 액션을 생성해 실행하는 데까지 걸리는 시간: Time to First Action(TTFA)라고 주장한다.\nTTFA를 줄이기 위해 FASTER는 Horizon-Aware Schedule(HAS)을 제안한다. HAS는 동일한 청크 안에서도 앞쪽 액션들이 디노이징 스텝 중 noise에서 estimated clean action으로 향하는 straightness가 더 크며, 디노이징 스텝 초반과 후반에 생성한 estimated clean action의 차이가 작다는 근거(Figure 3)를 토대로, 앞쪽 액션들은 더 빠른 샘플링 스텝만에 결과로 내보내고, 뒤의 액션들은 나중 스텝에 내보내는 인덱스 기반 스케줄링이다.\n그러나 기존 VLA들은 상수 스케줄링에 맞춰 최적화됐기 때문에 인덱스 기반 HAS로 전환 시 파인튜닝 갭이 크고, 앞쪽 액션들은 대부분 HAS에 따라 노이즈가 섞이지 않은 정답이 학습 중 모델에게 그대로 입력될 확률이 높아 학습이 쉽게 붕괴한다고 한다. 따라서 저자들은 실제 적용에는 학습 배치에서 HAS와 원래의 상수 스케줄링 각각으로부터 p, 1-p 확률로 청크를 샘플링하는 혼합 스케줄을 사용했다. 또한 HAS는 Training-time RTC의 액션 컨디셔닝 전략과도 자연스럽게 이어진다고 한다.",
+    "crumbs": [
+      "Reading Notes",
+      "FASTER"
+    ]
+  },
+  {
+    "objectID": "notes/faster/index.html#thoughts",
+    "href": "notes/faster/index.html#thoughts",
+    "title": "FASTER",
+    "section": "Thoughts",
+    "text": "Thoughts\n\n직관적으로 저자들이 주장하는 알고리즘의 근거를 수학적으로 시각화한 자료가 인상적이다. 메이저 컨퍼런스 페이퍼에도 연구진이 주장하는 문제 상황, 방법론의 효과가 정량적인 자료 없이 말이나 추정으로 쓰여 있는 경우가 꽤 많은데 읽는 입장에서 설득력을 높이는 좋은 장치인 것 같다. 이후 연구에 꼭 활용해야겠다.\n청크의 consistency, reactivity를 다룬 여러 논문을 읽었지만, FASTER에서도 inter-chunk discontinuity를 구체적으로 측정하지 않았다. 청크 사이의 discontinuity를 어떻게 측정할 수 있으며(육안으로 jerk 확인 외) 그것이 구체적으로 어떻게 모델 동작의 distributional shift로 이어지는지 확인할 수 있나?\n앞쪽 액션을 상대적으로 빠른 디노이징 스텝만에 꺼내는 HAS 특성상, 반대로 긴 텀을 두거나 과거의 기억과 이력을 참고해야 하는 작업에서는 어떤 이슈가 있고, 있다면 어떻게 개선할 수 있을지?",
+    "crumbs": [
+      "Reading Notes",
+      "FASTER"
+    ]
+  },
+  {
+    "objectID": "notes/diffusion-policy/index.html",
+    "href": "notes/diffusion-policy/index.html",
+    "title": "Diffusion Policy",
+    "section": "",
+    "text": "RSS 2023 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "Diffusion Policy"
+    ]
+  },
+  {
+    "objectID": "notes/diffusion-policy/index.html#brief-summary",
+    "href": "notes/diffusion-policy/index.html#brief-summary",
+    "title": "Diffusion Policy",
+    "section": "Brief Summary",
+    "text": "Brief Summary\nDiffusion Policy는 데모 기반 policy 학습(BC)을 obs→action supervised regression으로 가볍게 풀 수 없는 이유로 robot action의 세 가지 특성을 든다: multimodal 분포, sequential correlation, 높은 정밀도 요구. 선행 연구는 이를 두 방향으로 풀었다. 하나는 action 표현을 바꾸는 explicit policy(GMM, categorical)이고, 다른 하나는 policy를 implicit(EBM, IBC)으로 바꾸는 것이다. 저자는 explicit 방식은 하이퍼파라미터 설정에 민감하고 mode collapse가 생기며 고정밀 행동을 표현하는 데 한계가 있다고 지적한다. 또한 implicit 방식은 정규화 상수 Z를 negative sampling으로 추정해야 해서 학습이 불안정하다고 한다.\nDiffusion Policy는 policy를 관측에 조건부인 DDPM으로 정의한다. 주장하는 세 가지 성질:\n\nscore를 학습하고 Langevin sampling을 하기 때문에 multimodal 분포를 표현할 수 있다.\n고차원 출력으로 확장되므로 액션 시퀀스를 한꺼번에 예측할 수 있다.\nscore는 정규화 상수 Z와 무관하므로 negative sampling 없이 안정적으로 학습된다.\n\n그리고 Diffusion Policy를 실제 로봇에 적용하기 위해 세 가지 설계를 더한다:\n\nReceding horizon: 과거의 관측을 보고 앞으로의 액션들을 예측하고, 그중 일부만 실행한 뒤 다시 계획한다. 시간적 일관성과 반응성의 균형을 위해서.\nObservation conditioning: 관측을 생성 대상이 아니라 조건으로만 취급해 vision encoder를 denoising 횟수와 무관하게 한 번만 계산해도 된다.\nTime-series 디퓨전 트랜스포머: CNN의 over-smoothing을 줄일 수 있다고 추정한다. 그러나 visual 및 실물 작업에는 CNN이 더 나았다. 트랜스포머의 효과는 state 기반, 고주파 작업에 한정된다.\n\n검증 벤치마크: Robomimic, Push-T, Multimodal Block Pushing, Franka Kitchen. 비교 모델: LSTM-GMM, IBC, BET.",
+    "crumbs": [
+      "Reading Notes",
+      "Diffusion Policy"
+    ]
+  },
+  {
+    "objectID": "notes/diffusion-policy/index.html#thoughts",
+    "href": "notes/diffusion-policy/index.html#thoughts",
+    "title": "Diffusion Policy",
+    "section": "Thoughts",
+    "text": "Thoughts\n\nDiffusion Policy는 과거의 관측에서 액션 시퀀스를 생성하는데, history-conditioned policy의 ‘causal confusion’ 이슈가 나타나지 않는지?\nReceding horizon을 적용하면 특별히 움직임 jerk는 없는지?",
+    "crumbs": [
+      "Reading Notes",
+      "Diffusion Policy"
+    ]
+  },
+  {
+    "objectID": "notes/diffusion-policy/index.html#act와-비교",
+    "href": "notes/diffusion-policy/index.html#act와-비교",
+    "title": "Diffusion Policy",
+    "section": "ACT와 비교",
+    "text": "ACT와 비교\nACT는 IL 기반의 로봇 제어를 시도한다. 세부적으로 데모를 수집할 수 있는 저가 teleop 시스템, action chunk, ensembling을 제안했다. Diffusion Policy는 로봇 action의 multimodality, temporal correlation, 고정밀 요구 문제를 다룬다. Policy를 관측에 조건부인 DDPM으로 구성해(실제 구현은 DDIM) 네트워크가 예측한 noise로 실제 action을 생성한다. 추가로 receding horizon 방식을 제안하고 CNN 및 transformer 기반 아키텍처 두 종류를 비교했다.\n\nIn Common\n로봇 sequential action을 생성한다.\n\n\nDifferences in perspective\n\nACT는 sequence 예측의 장점과 동기를 IL 이론 관점, 즉 IL의 compounding error 해결과 데모 데이터의 non-Markovian 멈춤 해결에서 찾는다. 또한 청크를 생성하는 아키텍처로 트랜스포머 계열(CVAE)을 사용했다.\nDiffusion Policy는 multimodal action 분포를 극복할 수 있다는 “diffusion스러운” 관점에서 해석했다. 또한 액션 시퀀스를 생성하는 아키텍처로 DDPM을 사용했다.\n\n\n\nDifferences in execution\n\nACT는 매 스텝 chunk를 생성하고, 중첩된 여러 시점의 chunk들을 ensemble한다.\nDiffusion Policy는 과거 T_o step의 관측을 보고 다음 T_p step의 액션 시퀀스를 생성하고, 그중 일부 T_a step만 실행한다.",
+    "crumbs": [
+      "Reading Notes",
+      "Diffusion Policy"
+    ]
+  },
+  {
+    "objectID": "notes/rtc/index.html",
+    "href": "notes/rtc/index.html",
+    "title": "RTC",
+    "section": "",
+    "text": "NeurIPS 2025 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "RTC"
+    ]
+  },
+  {
+    "objectID": "notes/rtc/index.html#brief-summary",
+    "href": "notes/rtc/index.html#brief-summary",
+    "title": "RTC",
+    "section": "Brief Summary",
+    "text": "Brief Summary\n로봇이 추론 중에도 주변 세상은 물리법칙에 의해 계속 변화하기 때문에 인풋과 아웃풋 사이의 지연은 성능에 큰 영향을 준다. 청크를 사용한 방법들이 이미 많은 태스크에서 SOTA를 달성했지만 여전히 latency 이슈가 존재한다. 청크는 본질적으로 외부 자극에 대한 시스템의 반응성을 희생하고, 청크 사이 전환점에서 불연속성을 낳는다. 또한 나이브한 스무딩(ACT 등)은 유효한 액션을 보장하지 못하며 성능을 더 떨어뜨리기도 한다.\nRTC는 비동기적 액션 청킹을 인페인팅 문제로 접근한다. 비동기 추론에서 현재 실행 중인 청크 뒤에 새로 청크가 만들어지는 딜레이 동안은 당장 새 청크가 준비되지 않았으므로, 현재 청크를 이어서 사용한다. 이때 새로 만든 청크는 이전의 청크보다 더 최근의 관측을 토대로 만들어지기 때문에 두 청크를 naive하게 이어붙이면 사이에서 불연속이 발생한다. RTC는 이를 해결하기 위해 새로 만드는 청크가 이전 청크의 액션과 이어질 수 있게 guidance weight를 1로 주고, 이후 두 청크가 겹치는 구간에는 점진적으로 감소하는 gw를 주다가 이전 청크가 끝나고 완전히 새로운 청크만이 관여하는 호라이즌부터는 gw를 0으로 준다. RTC는 이러한 알고리즘을 inpainting으로 설명한다.\nFlow-based VLA의 vector field term에 guidance term을 더하고, W를 소프트하게 설계해 초반 액션들은 이전 청크의 액션과 이어지면서, 이후의 액션들에는 점진적으로 마스킹을 줄인다.",
+    "crumbs": [
+      "Reading Notes",
+      "RTC"
+    ]
+  },
+  {
+    "objectID": "notes/rtc/index.html#thoughts",
+    "href": "notes/rtc/index.html#thoughts",
+    "title": "RTC",
+    "section": "Thoughts",
+    "text": "Thoughts\n\n3.2에서 이전 청크의 d 액션들로만 inpainting하면 특히 d가 작을 때 가이던스 시그널이 약하고, 이에 따라 새로운 청크에서 불연속성이 여전히 남을 수 있는데, RTC는 d뿐만 아니라 청크끼리 겹치는 H-s만큼의 액션까지 inpainting(=soft masking)해서 청크 간의 연속성을 보존한다. 반대로 soft masking 때문에 발생하는 손해는 없을까? 새로 생성하는 청크의 꽤 많은 부분((H-s)/H)이 inpainting으로 인해 이전 청크 쪽으로 당겨지기 때문에? FASTER에서 RTC를 따를 때의 반응성 손실에 대해 다룬다.\nWhy inpainting? What makes inpainting so special in this paper? Why not some other approach? 결국 RTC에서 inpainting의 핵심은 새로 생성하는 청크의 액션들이 이전 청크와 이어지면서 뒷부분은 자연스럽게 inpainting 시킨다는 점인데, 유사한 기능을 할 수 있는 다른 아키텍처나 수학적 모델링 중에 더 좋은 게 있을까?",
+    "crumbs": [
+      "Reading Notes",
+      "RTC"
+    ]
   },
   {
     "objectID": "notes/act/index.html",
     "href": "notes/act/index.html",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "title": "ACT",
     "section": "",
-    "text": "노트메타\n\n\n\n\n논문: arXiv · (Zhao 기타 2023년)\n읽은 범위: 전체\n상태: done"
+    "text": "RSS 2023 · arXiv",
+    "crumbs": [
+      "Reading Notes",
+      "ACT"
+    ]
   },
   {
-    "objectID": "notes/act/index.html#tldr",
-    "href": "notes/act/index.html#tldr",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "TL;DR",
-    "text": "TL;DR"
+    "objectID": "notes/act/index.html#brief-summary",
+    "href": "notes/act/index.html#brief-summary",
+    "title": "ACT",
+    "section": "Brief Summary",
+    "text": "Brief Summary\n고정밀 로봇 제어를 학습 기반으로 풀기 위해 IL(BC)의 흔한 컴파운딩 에러를 해결해야 한다. ACT는 이를 위해 action chunking을 도입했다. 청킹은 effective horizon을 줄이는 효과가 있으며, 휴먼 데모 안의 비-마코비안 행동(멈춤)을 causal confusion 이슈 없이 극복할 수 있다고 한다.\n다만 naive한 청킹은 로봇 행동이 jerk하게 만들기 때문에, 매 타임 스텝 policy를 쿼리해 얻은 여러 시점의 청크들을 오버랩하고 이를 temporal ensemble했다. 보통의 스무딩이 인접한 타임 스텝끼리 묶어(가로축) bias를 유발하는 것과 달리, TE는 같은 타임 스텝의 액션을 묶는다(세로축). 마지막으로 noisy한 사람의 데모를 학습하기 위해, 인코더가 스타일 변수 z를 뽑아 디코더에 전달하는 CVAE 아키텍처를 사용했다.",
+    "crumbs": [
+      "Reading Notes",
+      "ACT"
+    ]
   },
   {
-    "objectID": "notes/act/index.html#문제-설정",
-    "href": "notes/act/index.html#문제-설정",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "문제 설정",
-    "text": "문제 설정\n\n풀려는 문제:\n기존 방법의 한계 (저자 주장):\n가정·범위:"
-  },
-  {
-    "objectID": "notes/act/index.html#핵심-아이디어와-방법",
-    "href": "notes/act/index.html#핵심-아이디어와-방법",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "핵심 아이디어와 방법",
-    "text": "핵심 아이디어와 방법"
-  },
-  {
-    "objectID": "notes/act/index.html#주장과-근거",
-    "href": "notes/act/index.html#주장과-근거",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "주장과 근거",
-    "text": "주장과 근거\n\n\n\n\n\n\n\n\n주장\n근거 (§ / Fig / Tab)\n내 평가\n\n\n\n\nChunking이 compounding error를 줄인다\n\n\n\n\nTemporal ensembling이 jerky motion을 줄인다"
-  },
-  {
-    "objectID": "notes/act/index.html#연구자의-사고방식",
-    "href": "notes/act/index.html#연구자의-사고방식",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "연구자의 사고방식",
-    "text": "연구자의 사고방식"
-  },
-  {
-    "objectID": "notes/act/index.html#의문점-한계",
-    "href": "notes/act/index.html#의문점-한계",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "의문점 · 한계",
-    "text": "의문점 · 한계\n\n매 스텝 예측 + temporal ensembling 하에서도 compounding error 감소를 주장할 수 있는가\n고정된 chunk 길이와 ensembling 가중치가 길이·난이도가 다른 태스크에서도 유효한가\n평균화가 multimodal action에서 mode averaging을 일으키지 않는가 → Open Questions"
-  },
-  {
-    "objectID": "notes/act/index.html#파생-아이디어",
-    "href": "notes/act/index.html#파생-아이디어",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "파생 아이디어",
-    "text": "파생 아이디어"
-  },
-  {
-    "objectID": "notes/act/index.html#관련-논문",
-    "href": "notes/act/index.html#관련-논문",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "관련 논문",
-    "text": "관련 논문\n\nDiffusion Policy (Chi 기타 2023년) — 같은 청크 예측, 다른 실행 방식(부분 실행 후 재계획)"
-  },
-  {
-    "objectID": "notes/act/index.html#references",
-    "href": "notes/act/index.html#references",
-    "title": "ACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "section": "References",
-    "text": "References\n\n\nChi, Cheng, Siyuan Feng, Yilun Du, 기타. 2023년. “Diffusion Policy: Visuomotor Policy Learning via Action Diffusion”. Robotics: Science and Systems (RSS).\n\n\nZhao, Tony Z., Vikash Kumar, Sergey Levine, 와/과 Chelsea Finn. 2023년. “Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware”. Robotics: Science and Systems (RSS)."
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html",
-    "href": "ideas/emergency-policy/index.html",
-    "title": "Emergency Policy (가칭)",
-    "section": "",
-    "text": "노트상태\n\n\n\nopen 출발한 질문: Open Questions › 반응성 · 실시간 추론"
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html#동기",
-    "href": "ideas/emergency-policy/index.html#동기",
-    "title": "Emergency Policy (가칭)",
-    "section": "동기",
-    "text": "동기"
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html#가설",
-    "href": "ideas/emergency-policy/index.html#가설",
-    "title": "Emergency Policy (가칭)",
-    "section": "가설",
-    "text": "가설"
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html#기존-연구와의-차이",
-    "href": "ideas/emergency-policy/index.html#기존-연구와의-차이",
-    "title": "Emergency Policy (가칭)",
-    "section": "기존 연구와의 차이",
-    "text": "기존 연구와의 차이\n\n\n\n방법\n무엇이 같은가\n무엇이 다른가\n\n\n\n\nRTC\n\n\n\n\nFASTER"
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html#검증-계획",
-    "href": "ideas/emergency-policy/index.html#검증-계획",
-    "title": "Emergency Policy (가칭)",
-    "section": "검증 계획",
-    "text": "검증 계획\n\n최소 실험:\n환경 / 모델 / 데이터:\n지표:\n반증 조건:"
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html#실험-기록",
-    "href": "ideas/emergency-policy/index.html#실험-기록",
-    "title": "Emergency Policy (가칭)",
-    "section": "실험 기록",
-    "text": "실험 기록\n\nEXP-001"
-  },
-  {
-    "objectID": "ideas/emergency-policy/index.html#로그",
-    "href": "ideas/emergency-policy/index.html#로그",
-    "title": "Emergency Policy (가칭)",
-    "section": "로그",
-    "text": "로그\n\n2026-12-18: 생성"
-  },
-  {
-    "objectID": "ideas/index.html",
-    "href": "ideas/index.html",
-    "title": "Ideas",
-    "section": "",
-    "text": "새 아이디어: scripts/new.sh idea &lt;slug&gt; (템플릿: _templates/idea.qmd)\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\nEmergency Policy (가칭)\n\n\n\nreal-time\n\naction-chunking\n\n\n\n\n돌발 사건이 관측되면 main 청크 추론과 무관하게 즉시 반응용 청크를 만들어 merge/교체\n\n\n\n\n\n\n\n\n18.\n\n\n\n\n:::\n:::\n:::\n일치 없음\n:::\n:::"
+    "objectID": "notes/act/index.html#thoughts",
+    "href": "notes/act/index.html#thoughts",
+    "title": "ACT",
+    "section": "Thoughts",
+    "text": "Thoughts\n\nACT는 어떻게 compounding error를 줄이는가? ACT는 effective horizon이 청크 길이에 반비례해 감소하므로 IL의 컴파운딩 에러를 줄일 수 있다고 한다. 이는 청킹을 naive하게 적용할 때(청크를 k스텝마다 예측해 policy 쿼리 횟수를 k배 줄이는)의 효과다. 그러나 실제 ACT는 로봇의 움직임이 끊어진다는 이유로 매 스텝 policy가 청크를 추론하고, 추론한 청크들을 앙상블한다. Policy가 매 스텝 추론하면 effective horizon이 다시 늘어나지 않나? ACT에게 effective horizon 줄이는 것 외에 IL 컴파운딩 에러를 감소시키는 요인이 뭐가 있는지?\n앙상블 가중치와 청크 길이에 대한 분석 여러 시점에서 생성된 청크들을 앙상블할 때, 가장 오래전에 생성된 액션에 가장 크게 가중치를 부여하는 이유가 뭘까? 또한 m에 따른 성능 분석(실험, 수식)이 없다. 논문에서 검증한 태스크 외에 더 다양한 길이와 난이도의 작업에서도 ACT가 유효하게 작동할지? 청크 길이를 1~400으로 설정하며 실험한 결과는 있지만, 4개 설정의 평균만 기록해서 작업마다 최적의 m과 k가 있는지(있다면 무엇인지) 나타나지 않는다.\n앙상블 도입의 근거로서 ’안정성’에 대한 부족한 설명 naive chunking 대신 TE 구조를 도입한 이유가 움직임의 jerk인데, 두 방법 사이에 smoothness가 얼마나 차이 나는지에 대한 지표가 없다. naive chunking은 정량적으로 얼마나 jerk한가? 안정성이라는 항목을 어떻게 측정할 수 있을까?\naction mode averaging 앙상블이 야기하는 액션의 평균화가 액션 간 mode를 섞어 성능을 떨어뜨리는가? 서로 다른 관측에서 나온 청크가 같은 mode에 속한다는 보장은 없지 않나?",
+    "crumbs": [
+      "Reading Notes",
+      "ACT"
+    ]
   },
   {
     "objectID": "notes/index.html",
     "href": "notes/index.html",
-    "title": "Paper Notes",
+    "title": "Reading Notes",
     "section": "",
-    "text": "새 노트: scripts/new.sh note &lt;slug&gt; (템플릿: _templates/paper-note.qmd)\n\n\n\n\n\n\n   \n    \n    \n      정렬\n      디폴트\n      \n        읽은 날 - 날짜(오름차순)\n      \n      \n        읽은 날 - 날짜(내림차순)\n      \n      \n        제목\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n읽은 날\n\n\n\n제목\n\n\n\n논문\n\n\n\n분류\n\n\n\n\n\n\n\n\n2026. 11. 1.\n\n\nACT: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n\n\nZhao et al. · RSS 2023\n\n\naction-chunking, imitation-learning\n\n\n\n\n\n\n일치 없음"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Heemang Park",
-    "section": "",
-    "text": "Multi-agent System\nApplicable AI for robotics\nHow to compose consistent and reactive actions"
-  },
-  {
-    "objectID": "about.html#research-interests",
-    "href": "about.html#research-interests",
-    "title": "Heemang Park",
-    "section": "",
-    "text": "Multi-agent System\nApplicable AI for robotics\nHow to compose consistent and reactive actions"
-  },
-  {
-    "objectID": "about.html#experience",
-    "href": "about.html#experience",
-    "title": "Heemang Park",
-    "section": "Experience",
-    "text": "Experience\n\nCLOBOT (2024.03 – 현재)\n전문연구요원"
-  },
-  {
-    "objectID": "about.html#education",
-    "href": "about.html#education",
-    "title": "Heemang Park",
-    "section": "Education",
-    "text": "Education\n\nKAIST (2022.03 – 2024.02)\nM.S. in Industrial & Systems Engineering\nKorea University (2018.03 – 2022.02)\nB.S. in Industrial and Management Engineering"
-  },
-  {
-    "objectID": "about.html#publications",
-    "href": "about.html#publications",
-    "title": "Heemang Park",
-    "section": "Publications",
-    "text": "Publications\n\nLearning to schedule in multi-agent pathfinding (IROS 2023)\nNLNS-MASPF for solving Multi-Agent scheduling and Path-Finding (IROS 2024)"
-  },
-  {
-    "objectID": "about.html#projects",
-    "href": "about.html#projects",
-    "title": "Heemang Park",
-    "section": "Projects",
-    "text": "Projects"
-  },
-  {
-    "objectID": "about.html#skills",
-    "href": "about.html#skills",
-    "title": "Heemang Park",
-    "section": "Skills",
-    "text": "Skills"
-  },
-  {
-    "objectID": "maps/index.html",
-    "href": "maps/index.html",
-    "title": "Reading Maps",
-    "section": "",
-    "text": "Action Chunking: 청크 예측에서 실시간 실행까지\n\n\nACT부터 real-time VLA까지, 청크를 어떻게 만들고 이어 붙이고 제때 실행하는가\n\n\n\n\n\n18.\n\n\n\n\n:::\n\n:::\n:::\n일치 없음\n:::\n:::"
-  },
-  {
-    "objectID": "experiments/exp-001-sample/index.html",
-    "href": "experiments/exp-001-sample/index.html",
-    "title": "EXP-001: 샘플 실험",
-    "section": "",
-    "text": "노트요약\n\n\n\n\n검증하는 가설: Emergency Policy — \n결론: 불확실\n재현: repo URL @ commit TODO"
-  },
-  {
-    "objectID": "experiments/exp-001-sample/index.html#목적",
-    "href": "experiments/exp-001-sample/index.html#목적",
-    "title": "EXP-001: 샘플 실험",
-    "section": "목적",
-    "text": "목적"
-  },
-  {
-    "objectID": "experiments/exp-001-sample/index.html#설정",
-    "href": "experiments/exp-001-sample/index.html#설정",
-    "title": "EXP-001: 샘플 실험",
-    "section": "설정",
-    "text": "설정\n\n\n\n항목\n값\n\n\n\n\n환경 / 태스크\n\n\n\n모델 / 체크포인트\n\n\n\n데이터\n\n\n\n주요 하이퍼파라미터\n\n\n\nSeeds / 에피소드 수\n\n\n\n하드웨어"
-  },
-  {
-    "objectID": "experiments/exp-001-sample/index.html#결과",
-    "href": "experiments/exp-001-sample/index.html#결과",
-    "title": "EXP-001: 샘플 실험",
-    "section": "결과",
-    "text": "결과\n# 실행되지 않는 예시 코드 블록 (하이라이트만).\n# 실행하려면 ```{python} 으로 바꾸고 로컬에서 quarto render 후 _freeze/를 커밋.\nimport numpy as np\nsuccess = {\"baseline\": 0.0, \"ours\": 0.0}"
-  },
-  {
-    "objectID": "experiments/exp-001-sample/index.html#해석",
-    "href": "experiments/exp-001-sample/index.html#해석",
-    "title": "EXP-001: 샘플 실험",
-    "section": "해석",
-    "text": "해석"
-  },
-  {
-    "objectID": "experiments/exp-001-sample/index.html#다음-단계",
-    "href": "experiments/exp-001-sample/index.html#다음-단계",
-    "title": "EXP-001: 샘플 실험",
-    "section": "다음 단계",
-    "text": "다음 단계\n\n[ ]"
+    "text": "ACT\n    RSS 2023\n    \n    Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware\n    \n    \n    action-chunkingimitation-learning\n    \n  \n\n  \n    Diffusion Policy\n    RSS 2023\n    \n    Diffusion Policy: Visuomotor Policy Learning via Action Diffusion\n    \n    \n    action-chunkingimitation-learning\n    \n  \n\n  \n    Why AC\n    CoRL 2026\n    \n    Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?\n    \n    \n    action-chunkingimitation-learning\n    \n  \n\n  \n    AC & EDC\n    ICLR 2026\n    \n    Action Chunking and Exploratory Data Collection Yield Exponential Improvements in Behavior Cloning for Continuous Control\n    \n    \n    action-chunkingimitation-learning\n    \n  \n\n  \n    BID\n    ICLR 2025\n    \n    Bidirectional Decoding: Improving Action Chunking via Guided Test-Time Sampling\n    \n    \n    action-chunking\n    \n  \n\n  \n    VLA Reactive\n    CoRL 2026\n    \n    What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation\n    \n    \n    action-chunkingreal-timeVLA\n    \n  \n\n  \n    RTC\n    NeurIPS 2025\n    \n    Real-Time Execution of Action Chunking Flow Policies\n    \n    \n    action-chunkingreal-timeVLA\n    \n  \n\n  \n    FASTER\n    NeurIPS 2026\n    \n    FASTER: Rethinking Real-Time Flow VLAs\n    \n    \n    action-chunkingreal-timeVLA\n    \n  \n\n\n일치 없음",
+    "crumbs": [
+      "Reading Notes"
+    ]
   }
 ]
